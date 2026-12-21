@@ -97,15 +97,15 @@ CLAYは初心者専用でも、上級者専用でも、エンジニア専用で�
 | [PRIVACY_AND_DATA_HANDLING.md](./docs/PRIVACY_AND_DATA_HANDLING.md) | 個人情報・機密情報の取り扱い |
 | [RESPONSIBLE_USE.md](./docs/RESPONSIBLE_USE.md) | 法令・倫理・他者への配慮 |
 | [VERSIONING.md](./docs/VERSIONING.md) | バージョンの読み方と互換性の注意 |
-| [LICENSE_POLICY_JA.md](./LICENSE_POLICY_JA.md) | ライセンスの現状と将来の希望条件。法的ライセンス本文ではありません |
+| [LICENSE_POLICY_JA.md](./LICENSE_POLICY_JA.md) | 現行ライセンス方針の説明。法的ライセンス本文ではありません |
 
 技術的な詳細は [CLAY Personalizationパッケージ](./CLAY%20Personalization/) 内の仕様書、スキーマ、コード、テストを参照してください。
 
 ### ライセンスの現状
 
-リポジトリ直下の `LICENSE` は、現在 **PolyForm Noncommercial License 1.0.0** です。このライセンス本文は非商用目的の変更・再配布を一定の条件で認めています。開発者が今回検討している「第三者への再配布には事前許可を求めたい」という希望とは一致していません。
+リポジトリ直下の `LICENSE` は **PolyForm Noncommercial License 1.0.0** です。商用利用はこのライセンスでは許諾されません。非商用目的の利用・変更・再配布は、ライセンス本文の条件の範囲内で認められます。
 
-そのため、[LICENSE_POLICY_JA.md](./LICENSE_POLICY_JA.md) は将来の希望条件を整理した検討資料であり、現在の `LICENSE` の条件を変更するものではありません。正式なライセンスが確定・差し替えられるまでは、必ず現行 `LICENSE` 本文を確認してください。
+[LICENSE_POLICY_JA.md](./LICENSE_POLICY_JA.md) は現行方針を説明する補助文書であり、現在の `LICENSE` の条件を変更するものではありません。利用条件の判断では、必ず現行 `LICENSE` 本文を確認してください。`LICENSE_POLICY_JA(1).md` は過去の検討ドラフトであり、現行方針ではありません。
 
 ### 開発者から
 
@@ -123,4 +123,4 @@ CLAY Personalization is an experimental foundation for shaping how an LLM intera
 
 CLAY is not designed for one skill level, profession, or preferred relationship with AI. Users may treat an LLM as a tool, assistant, collaborator, learning partner, or something else. CLAY does not prescribe that relationship. It offers a flexible foundation that users can adapt and continue developing. A stable software release and a fully personalized environment are different things.
 
-The current package baseline is v0.4.3 and targets ChatGPT first. Compatibility with other LLMs, local models, agent-based systems, and wearable interfaces is a future exploration area, not a current guarantee. The repository's existing `LICENSE` is PolyForm Noncommercial License 1.0.0; the developer's later preference for prior permission before third-party redistribution is not implemented by that license. See `LICENSE_POLICY_JA.md` for the distinction.
+The current package baseline is v0.4.3 and targets ChatGPT first. Compatibility with other LLMs, local models, agent-based systems, and wearable interfaces is a future exploration area, not a current guarantee. The repository's `LICENSE` is PolyForm Noncommercial License 1.0.0. Commercial use is not licensed under those terms; noncommercial use is permitted only within the license conditions. See `LICENSE_POLICY_JA.md` for the current policy explanation.
