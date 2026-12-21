@@ -22,7 +22,7 @@
 
 リポジトリ直下の `LICENSE` は拡張子なしの既存ファイルです。中身はPolyForm Noncommercial License 1.0.0です。このパックでは `LICENSE` を置換していません。
 
-`LICENSE_POLICY_JA.md` は現行ライセンスと将来希望する条件の不一致を説明する検討メモです。これを `LICENSE` の代わりとして扱わないでください。正式なライセンスを選定・確認した後に、既存の `LICENSE` を差し替えるか判断してください。
+`LICENSE_POLICY_JA.md` は現行ライセンス方針を説明する補助文書です。これを `LICENSE` の代わりとして扱わないでください。商用利用は PolyForm Noncommercial License 1.0.0 では許諾されず、非商用利用はライセンス本文の条件の範囲内で認められます。
 
 ## 推奨アップロード順
 
