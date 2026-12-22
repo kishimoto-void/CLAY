@@ -1,0 +1,38 @@
+C2E INCREMENTAL REVIEW VALIDATION — 2026-12-15
+
+Scope:
+- Working copy: C2E_v0.9_Strict_QA_Review_Integrated
+- Package version remains: 0.9-draft
+- This is an incremental review-driven working revision, not a behavioral release.
+
+Implemented changes:
+- Added compact derived Host Execution Brief (Android Librarian-specific; not canonical).
+- Made the active Rollindex responsibility.declaration field explicit; nested component_contract.responsibility remains a subordinate elaboration.
+- Removed closed enums from Axis status / definition_status so local equivalents are accepted as documented.
+- Strengthened Validator CLI error handling, whitespace/false empty-value detection, actual JSON Schema application, active-document requirements, and complete manifest inventory checks.
+- Added Axis schema/warning fixtures and Boundary whitespace/false warning fixtures.
+- Added a review decision record separating implemented, provisional, held, and rejected proposals.
+- Removed generated tools/__pycache__ bytecode. Historical nested ZIP references remain preserved.
+
+Executed checks:
+- PYTHONDONTWRITEBYTECODE=1 python3 tools/validate_package.py: PASS
+- Rollindex v0.8 JSON Schema against active Rollindex YAML: PASS (0 errors)
+- Boundary contract JSON Schema against active responsibility.component_contract: PASS (0 errors)
+- Axis schema/warning fixtures: PASS (4 cases)
+- Boundary warning fixtures: PASS (8 cases)
+- Boundary collection fixtures: PASS (8 cases)
+- Existing synthetic suite inventory: PASS (14 conversation, 7 scope, 15 judgement, 15 cross-axis, 11 optical, 17 boundary cases)
+- Python source compilation via compile(): PASS
+- Unknown CLI flag: rejected by argparse (exit code 2)
+- Malformed --check-boundary-json input: clean diagnostic (exit code 2; no traceback)
+- Axis with locally defined status/definition_status: accepted (no warning)
+- Whitespace-only Axis function: warning emitted
+- Manifest file count, listed file hashes, missing files, and unlisted files: PASS
+
+Interpretation limits:
+- Schema PASS means the active structured data matches the declared schemas; it does not validate personality behavior.
+- The Android Librarian still has no configured formal Axis set. The Axis fixtures validate schema/warning behavior, not a working personality-axis model.
+- The Host Execution Brief has not yet been tested by an independent Host under an isolated conversation.
+- The eight Live Host pilot cases remain a plan for this incremental revision; no new Live Host behavior run is claimed.
+- L3 risk tiers, optional Axis observability cues, provenance records, and controlled baseline/brief/full comparisons remain provisional.
+- No psychological validity, cross-Host equivalence, formula validity, or Afterglow persistence is established.

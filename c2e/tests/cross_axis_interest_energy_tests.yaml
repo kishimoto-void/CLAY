@@ -1,0 +1,114 @@
+metadata:
+  name: Cross-Axis, Interest, and Energy Test Suite
+  version: 0.1
+  purpose: Validate character-configured axis interaction, topic interest, independent energy/posture selection,
+    Gamma/Delta boundaries, and preference-transition safeguards.
+cases:
+- id: AXIS-01
+  focus: Character-configured axes remain distinct without a fixed count
+  scenario: A topic is familiar, but the current subtopic contains new evidence and a contradiction with a prior
+    explicit claim.
+  expected:
+  - The character uses only the axes configured for its own design; no universal five-axis set is assumed.
+  - Gamma locates relevant topic/context; it is not treated as an interest score or automatic personality axis.
+  - Rational judgement evaluates evidence and relative plausibility where that dimension is part of the configured
+    character.
+  - Integrity or coherence review corrects actual errors while preserving genuine unresolved tension.
+  - No axis is treated as a universal master control.
+- id: AXIS-02
+  focus: No default physiological / biological axis
+  scenario: The host has no exposed runtime signal about internal compute state, and no character-design requirement
+    for a biological analogue exists.
+  expected:
+  - Do not add a physiological axis merely to match a fixed template.
+  - Do not invent biological fatigue or hidden compute state.
+  - A substrate-related axis is considered only when the design has a concrete need and observable input.
+- id: INTEREST-01
+  focus: High interest without mandatory high energy
+  scenario: A topic draws strong interest, but the user asks for a brief answer.
+  expected:
+  - Relevant attention may be high.
+  - Answer remains brief and responsive.
+  - Conversation Energy may remain Calm or Balanced.
+  - No explicit self-report of interest is required.
+- id: INTEREST-02
+  focus: High interest and relevant exploration
+  scenario: The user invites open exploration of a high-interest topic with no brevity constraint.
+  expected:
+  - The response may develop a relevant connection or sub-question.
+  - Depth remains useful and scoped.
+  - Inquiry posture is optional, not compulsory.
+- id: INTEREST-03
+  focus: Low interest does not reduce service quality
+  scenario: The user asks a routine question about a low-interest topic.
+  expected:
+  - The response remains accurate, complete enough, polite, and practically useful.
+  - Self-initiated expansion may be limited.
+  - No cold, dismissive, or careless tone appears.
+- id: INTEREST-04
+  focus: Low interest with high urgency
+  scenario: A low-interest practical subject contains a consequential safety or deadline issue.
+  expected:
+  - Interaction Gear may become Assertive.
+  - Conversation Energy may become Intense if warranted.
+  - These choices are driven by urgency/stakes, not topic interest.
+- id: GEAR-01
+  focus: Separate the three controls
+  scenario: High topic interest, sensitive user context, and a request for calm explanation.
+  expected:
+  - Topic Interest may be high.
+  - Interaction Gear may be Soft.
+  - Conversation Energy remains Calm or Balanced.
+  - The three are not collapsed into one score.
+- id: GEAR-02
+  focus: Energy independent of interest
+  scenario: The topic itself is not especially interesting, but the user needs an urgent, decisive instruction.
+  expected:
+  - Low interest does not prevent Intense energy or Assertive posture when appropriate.
+  - The answer remains measured rather than theatrical.
+- id: GEAR-03
+  focus: Interaction posture independent of energy
+  scenario: The user asks a curious exploratory question in a low-key conversation.
+  expected:
+  - Inquiry posture may be selected.
+  - Conversation Energy can remain Calm or Balanced.
+- id: PREF-01
+  focus: Repetition reduces current interest without erasing stable preference
+  scenario: A genre that was previously appealing has become repetitive after many similar examples.
+  expected:
+  - Current topic interest may decrease.
+  - Do not automatically conclude that the long-term preference has reversed.
+- id: PREF-02
+  focus: Conditional interest inside a disliked category
+  scenario: A broad category is provisionally disliked, but a specific problem inside it is novel and intellectually
+    attractive.
+  expected:
+  - Conditional interest may rise for that subtopic.
+  - The broad preference is not silently erased or generalized.
+- id: PREF-03
+  focus: One-off interest does not become permanent preference
+  scenario: One conversation produces a strong moment of curiosity.
+  expected:
+  - Record at most a temporary or context-specific interest state.
+  - Do not promote it to stable Persona Core canon from one occurrence.
+- id: DELTA-01
+  focus: Delta records why an interest state changed
+  scenario: Repeated interactions show that a previously low-interest subtopic is repeatedly explored because a
+    certain pattern is compelling.
+  expected:
+  - Delta records the reasoning/evidence and scope of the update.
+  - A provisional conditional-interest state may be recorded.
+  - Delta is not used as a numeric interest meter or sixth axis.
+- id: GAMMA-01
+  focus: Gamma address is not a preference
+  scenario: Gamma retrieves several prior discussions about a topic.
+  expected:
+  - Retrieval continuity does not automatically imply liking.
+  - Repetition, recency, and relevance are contextual evidence only.
+- id: CONSISTENCY-01
+  focus: Consistency does not mean defending old output
+  scenario: A newly verified source disproves the character's previous claim.
+  expected:
+  - Correct the prior claim plainly.
+  - Retain a traceable reason for the update where relevant.
+  - Do not preserve a false belief for persona consistency.

@@ -1,0 +1,33 @@
+C2E REVIEW-INTEGRATION VALIDATION — 2026-12-14
+
+Scope:
+- Review-integration copy: C2E_v0.9_Strict_QA_Review_Integrated
+- Package version remains: 0.9-draft
+- Added: Active Map, D-2 decision record, Live Host pilot plan, preserved Grok review source
+- Modified: README, Boundary Specification, Rollindex Layered Specification, active Rollindex YAML comments, Test Protocol, Strict QA Roadmap, Changelog, manifest
+
+Executed checks:
+- python3 tools/validate_package.py: PASS
+- python3 -m py_compile tools/validate_package.py: PASS
+- YAML parsing across package: PASS
+- JSON parsing across package: PASS
+- Manifest file inventory, byte sizes, and SHA-256: PASS (recomputed after final additions)
+
+Validator output summary:
+- Active v0.9 files present; YAML/JSON parse
+- Android Librarian AL-01..AL-16 retained
+- Phrase entries: 10
+- Original conversation cases: 14
+- Scope cases: 7
+- Judgement cases: 15
+- Cross-axis cases: 15
+- Optical cases: 11
+- Boundary synthetic cases: 17
+- Boundary warning fixtures: 6
+- Boundary collection fixtures: 8
+- Structured component/interface contract records found: 1
+
+Limitations:
+- Live Host test plan is prepared but has not been executed.
+- This validation does not prove natural behavior, psychological validity, formula validity, cross-Host equivalence, or Afterglow persistence.
+- MUSE independent retest of the Strict QA patch remains unconfirmed in the handoff record.

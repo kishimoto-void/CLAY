@@ -1,0 +1,110 @@
+suite: C2E boundary contract validator warning fixtures
+status: synthetic_validator_unit_cases_not_runtime_behavior_tests
+cases:
+- id: BCW-01-empty
+  input: {}
+  expect_warning: true
+  note: Empty structured records are accepted but warned.
+- id: BCW-02-identity-only
+  input:
+    id: B-02
+    name: Unspecified contract
+  expect_warning: true
+  note: An identifier alone does not explain responsibility.
+- id: BCW-03-responsibility-only
+  input:
+    responsibility: Maintain the selected canonical preference definition.
+  expect_warning: false
+  note: Sparse but interpretable records are accepted without a field-completeness warning.
+- id: BCW-04-purpose-only
+  input:
+    purpose: Describe a single-purpose adapter.
+  expect_warning: false
+  note: A clear purpose can identify a minimal contract.
+- id: BCW-05-custom-extension
+  input:
+    id: B-05
+    purpose: Describe a custom integration.
+    responsibility: Translate the host-specific request.
+    retry_semantics: caller_defined
+  expect_warning: true
+  note: Unknown fields trigger a typo-check warning but remain valid extensions.
+- id: BCW-06-authority-only
+  input:
+    id: B-06
+    authority: May reject malformed input.
+  expect_warning: true
+  note: Authority without purpose or responsibility has weak role context.
+- id: BCW-07-whitespace-purpose
+  input:
+    purpose: "   "
+  expect_warning: true
+  note: Whitespace-only purpose is not substantive content.
+- id: BCW-08-false-responsibility
+  input:
+    responsibility: false
+  expect_warning: true
+  note: Boolean false is not a responsibility declaration.
+
+collection_cases:
+- id: BCC-01-empty-boundary-contract
+  input:
+    boundary_contract: {}
+  expect_records: 1
+  expect_warning: true
+  note: An empty boundary_contract block is a record and must reach the warning layer.
+- id: BCC-02-id-only-boundary-contract
+  input:
+    boundary_contract:
+      id: B-02
+  expect_records: 1
+  expect_warning: true
+  note: An id alone does not make the block a package-level reference.
+- id: BCC-03-package-level-reference
+  input:
+    boundary_contract:
+      specification: docs/C2E_BOUNDARY_SPECIFICATION_v0.1-draft.md
+      status: generic_contract_reference_not_a_fixed_architecture
+      principles:
+      - responsibility_is_distinct_from_authority
+  expect_records: 0
+  expect_warning: false
+  note: Populated reference-form blocks are not component records.
+- id: BCC-04-purpose-only-boundary-contract
+  input:
+    boundary_contract:
+      purpose: Describe a single-purpose adapter.
+  expect_records: 1
+  expect_warning: false
+  note: Sparse but interpretable records are collected without a warning.
+- id: BCC-05-empty-specification-marker
+  input:
+    boundary_contract:
+      specification: ""
+  expect_records: 1
+  expect_warning: true
+  note: An empty specification marker must not suppress record collection.
+- id: BCC-06-empty-principles-marker
+  input:
+    boundary_contract:
+      principles: []
+  expect_records: 1
+  expect_warning: true
+  note: An empty principles marker must not suppress record collection.
+- id: BCC-07-whitespace-reference-marker
+  input:
+    boundary_contract:
+      specification: "   "
+  expect_records: 1
+  expect_warning: true
+  note: Whitespace-only reference markers are treated as empty.
+- id: BCC-08-nested-empty-reference-markers
+  input:
+    boundary_contract:
+      principles:
+      - ""
+      - "  "
+      contract_fields: []
+  expect_records: 1
+  expect_warning: true
+  note: Containers with only empty values are treated as empty reference markers.

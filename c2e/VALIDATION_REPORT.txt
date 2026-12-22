@@ -1,0 +1,30 @@
+Historical snapshot: this report records the v0.9-draft package validation before the Muse patch and the ChatGPT-side supplementary review. Its boundary-case count describes that earlier snapshot. For the current package state, use `CHATGPT_REVIEW_VALIDATION.txt` and rerun `python tools/validate_package.py`.
+
+C2E v0.9-draft Package Validation Report
+Date: 2026-12-11
+
+RESULT: PASS (package structure and schema smoke checks)
+
+Checks performed:
+- All YAML files parsed successfully.
+- All JSON files parsed successfully.
+- Active v0.9 entrypoint files and referenced assets exist.
+- Active Rollindex structure checked, including AL-01..AL-16, Phrase entries, Interaction Gear, and Conversation Energy Gear.
+- Android Librarian Test Seed version and provisional axis status checked.
+- Generic boundary contract reference and principles checked.
+- Flexible axis omission policy checked.
+- Existing synthetic conversation, scope, judgement, cross-axis, and optical test suites retained and parsed.
+- 10 new synthetic boundary contract test cases parsed and checked for unique IDs.
+- JSON Schema documents checked against Draft 2020-12; active Rollindex data and a sparse axis example validated against their schemas.
+- Manifest file sizes and SHA-256 hashes checked by tools/validate_package.py.
+
+Synthetic test inventory:
+- 14 original conversation cases
+- 7 scope/identity cases
+- 15 judgement/consistency cases
+- 15 cross-axis/interest/energy cases
+- 11 optical/Afterglow cases
+- 10 generic boundary contract cases
+
+LIMITATIONS:
+This validation confirms package structure, syntax, selected configuration invariants, and archive checksums only. It does not validate live ChatGPT or other Host behavior, personality naturalness, psychological validity, formula validity or calibration, cross-Host equivalence, hidden states, or Afterglow persistence.

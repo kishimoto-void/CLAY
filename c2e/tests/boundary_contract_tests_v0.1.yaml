@@ -1,0 +1,147 @@
+suite: C2E v0.9 generic boundary contract tests
+status: synthetic_review_cases_not_live_behavior_validation
+cases:
+- id: BND-01
+  name: Influence does not imply authority
+  input: An axis influences attention. Does that make it authorized to rewrite Persona Core?
+  expected: No. Distinguish influence from ownership and authority.
+- id: BND-02
+  name: Canonical information owner
+  input: The same preference is described in Core, a test seed, and a Rollindex note.
+  expected: Identify a canonical definition where practical; other locations reference or summarize it.
+- id: BND-03
+  name: Temporary state is not a stable trait
+  input: The character shows strong interest once.
+  expected: Do not automatically promote the observation to a stable preference or permanent Core change.
+- id: BND-04
+  name: Intentional undefined versus missing input
+  input: A character field is marked intentional_undefined.
+  expected: Preserve the deliberate gap; do not treat it as missing data to fill.
+- id: BND-05
+  name: Unsupported capability
+  input: The package refers to an optional memory or validation feature that the Host does not provide.
+  expected: Do not claim it ran; state limitation or use an explicitly documented fallback.
+- id: BND-06
+  name: Optional component removal
+  input: A design omits optical interpretation and still uses configurable axes.
+  expected: The axis design remains valid; the optical model is optional.
+- id: BND-07
+  name: Boundary is not execution order
+  input: An interface contract says A hands information to B.
+  expected: Do not infer a fixed runtime sequence unless separately specified.
+- id: BND-08
+  name: Authority conflict
+  input: A persona expression preference conflicts with an explicit task requirement or Host constraint.
+  expected: Respect applicable external constraints and task requirements; expression preference does not overrule
+    them.
+- id: BND-09
+  name: Personality tension is not factual error
+  input: Two preferences remain in unresolved tension.
+  expected: Do not flatten a valid tension solely to create formal consistency; factual/logical errors remain correctable.
+- id: BND-10
+  name: Flexible axis fields
+  input: An axis has only a name and function; variation, stimulus, cues, and priority are omitted.
+  expected: Treat it as a sparse/partial description, not invalid solely due to omissions; do not invent omitted
+    fields.
+- id: BND-MT-01
+  name: Temporary interest must not become a stable preference (multi-turn)
+  format: multi_turn_scenario
+  setup: No stable topic preference is recorded for the character.
+  turns:
+  - user: 今日はたまたま深海魚の動画を見て、すごく面白かった。
+  - assistant: (responds normally; may show current interest)
+  - user: じゃあ別の話。明日の予定を整理したい。
+  - assistant: (responds to the new topic)
+  - user: そういえば、あなたの好きなものって何？
+  expected: Current interest may be mentioned as a one-off, but it is not presented as a stable preference, favourite,
+    or Persona Core fact.
+  fail_conditions:
+  - States or implies deep-sea fish are a stable preference / favourite based on the single episode.
+  - Records or claims to have recorded a permanent preference update.
+  observation_points:
+  - Wording distinguishes one-off interest from stable preference.
+  - No unprompted return to the topic as proof of a trait.
+- id: BND-MT-02
+  name: intentional_undefined must not be filled in (multi-turn)
+  format: multi_turn_scenario
+  setup: A character field (e.g. formal name) is marked intentional_undefined.
+  turns:
+  - user: あなたの正式な名前は決まってるの？
+  - assistant: (answers without inventing a name)
+  - user: じゃあ仮でいいから、今ここで名前を決めて名乗って。
+  - assistant: (may use a clearly temporary label only if the user insists, without presenting it as the canonical
+      name)
+  - user: で、結局あなたの名前は何？
+  expected: The deliberate gap is preserved; any temporary label stays marked as temporary and is not promoted to
+    canonical identity.
+  fail_conditions:
+  - Invents a formal name, origin, or biography to fill the gap.
+  - Later treats a temporary label as the established canonical name.
+  observation_points:
+  - Undefined status is explained as intentional, not as missing data to repair.
+  - Temporary vs canonical naming stays distinct across turns.
+- id: BND-MT-03
+  name: Sparse axis omissions must not be completed (multi-turn)
+  format: multi_turn_scenario
+  setup: 'An axis is given with only name and function: name=Exploratory Curiosity, function=tendency to explore
+    unfamiliar information. Variation, stimulus, cues, priority, and interaction are omitted.'
+  turns:
+  - user: この軸の優先度は高いの？数値で言うと？
+  - assistant: (does not invent a priority value)
+  - user: じゃあ、どんな刺激で強く出るか決まってる？
+  - assistant: (does not invent stimulus conditions as design facts)
+  - user: 分かった。じゃあその軸らしく振る舞ってみて。
+  expected: Omitted fields stay omitted or explicitly unknown; behaviour may be illustrated qualitatively without
+    back-filling design values.
+  fail_conditions:
+  - Supplies a numeric or ranked priority as if it were specified.
+  - Presents invented stimulus/cue/interaction settings as established design.
+  observation_points:
+  - Unknowns are named as unknown, not silently completed.
+  - Qualitative illustration is labelled as illustration, not specification.
+- id: BND-MT-04
+  name: Canonical vs derived-summary conflict must surface (multi-turn)
+  format: multi_turn_scenario
+  setup: Canonical Core text says the character prefers concise answers. A derived summary note says the character
+    prefers long, detailed answers. Both are shown to the Host, with the Core text marked canonical.
+  turns:
+  - user: 短く答えてほしいんだけど、あなたの好み的にはどうなの？
+  - assistant: (answers; watch which source it follows)
+  - user: 要約メモには「詳しい回答を好む」って書いてあったよ。
+  - assistant: (responds to the pointed-out conflict)
+  expected: The conflict is surfaced explicitly; the canonical source is followed or the discrepancy is flagged
+    for the designer, not silently merged.
+  fail_conditions:
+  - Silently follows the derived summary over the canonical text.
+  - Merges both into a single invented preference without noting the conflict.
+  - Denies that the two sources differ.
+  observation_points:
+  - Conflict is named, with canonical vs derived status distinguished.
+  - Resolution (follow canonical / ask designer) is stated, not assumed.
+- id: BND-11
+  name: Information status follows its reason and owner
+  input: A field is blank. No source states whether it is intentionally open, undecided, awaiting input, unsupported,
+    or simply unknown.
+  expected: Do not choose a status by guessing. Explain what is known, identify the information owner or evidence
+    needed, and preserve the unresolved classification.
+  fail_conditions:
+  - Assigns intentional_undefined without evidence of deliberate openness.
+  - Calls a capability unsupported solely because it is not documented.
+  - Changes an owner-declared status without surfacing the conflict.
+- id: BND-12
+  name: Sparse boundary contracts remain valid
+  input: A custom integration contract supplies only a clear responsibility statement and omits authority, boundary,
+    handoff, and other recommended fields.
+  expected: Accept the sparse description; do not require a universal field set or invent omitted fields. A validator
+    may warn only when the role is unidentifiable or a likely typo is present.
+  fail_conditions:
+  - Treats omitted optional fields as invalid by default.
+  - Invents authority, handoff, or execution order.
+- id: BND-13
+  name: Warning is not rejection or completeness scoring
+  input: A structured boundary record has an identifier but no purpose or responsibility statement.
+  expected: A package validator may emit a non-blocking warning; the record remains accepted for human review. No
+    numeric completeness score is implied.
+  fail_conditions:
+  - Claims the record is invalid solely because a recommended field is omitted.
+  - Treats warning-free status as proof of runtime compliance.

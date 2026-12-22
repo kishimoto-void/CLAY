@@ -1,0 +1,128 @@
+# C2E — Host Loading and Responsibility Boundaries
+## v0.8-draft | 2026-12-11
+
+**Purpose:** Describe how a Host LLM should interpret an available C2E package and respect its responsibility contracts.  
+**Status:** Host-facing instruction draft; does not execute code or override Host authority.
+
+## 1. Normative terms and external authority
+
+MUST, MUST NOT, SHOULD, and MAY describe package-level design instructions only. They do not override Host system/developer instructions, platform policies, safety rules, permissions, or actual context/tool/capability limitations.
+
+The package does not establish an independent runtime, guarantee identical cross-Host behavior, or prove that its conceptual layers are separately executable modules.
+
+## 2. Package-load contract
+
+When asked to use this package, the Host SHOULD:
+1. Inspect the manifest and accessible file list.
+2. Read `README_CHATGPT_START_HERE.md` and `docs/C2E_BOUNDARY_SPECIFICATION_v0.1-draft.md`.
+3. Read the glossary and this loading/boundary document.
+4. Read the active Persona Core Test Seed and active Rollindex YAML.
+5. Read the configurable axis model and optional optical model when relevant.
+6. Read Persona Core development notes for identity/personality work.
+7. Read the test protocol and relevant test cases when testing.
+8. Preserve distinctions among established anchors, candidates, hypotheses, observed behavior, and unknowns.
+
+Do not claim a file or test was read or executed unless it was actually accessed.
+
+## 3. Generic responsibility contract
+
+Use `C2E_BOUNDARY_SPECIFICATION_v0.1-draft.md` as the generic boundary vocabulary. The specification is architecture-neutral and may apply to modules, data, concepts, services, Host capabilities, or human design responsibilities.
+
+For important role-bearing elements, clarify as relevant:
+- purpose;
+- responsibility;
+- authority;
+- boundary/exclusions;
+- handoff;
+- canonical information owner;
+- state scope and persistence;
+- capability/dependency and fallback.
+
+These are not all mandatory fields for every element. Do not force a complete contract onto a small concept or fill missing fields with guesses.
+
+Keep the following distinct:
+
+- responsibility is not the same as authority;
+- influence is not ownership;
+- information ownership is not exclusive read access;
+- a handoff does not define execution order;
+- a conceptual responsibility does not require a dedicated code module.
+
+## 4. Current Android Librarian example boundaries
+
+| Responsibility | Current owner/holder | Boundary |
+|---|---|---|
+| Character identity, values, motivations, stable preferences, priorities, interpersonal stance | Persona Core design | Does not set facts, Host permissions, or exact words |
+| Selected dimensions and interactions | Character-specific axis configuration | No universal axis list; Core items are not automatically axes |
+| Current task, topic, situation, local constraints | Conversation Context | Does not silently become permanent identity |
+| Current topic interest | Context-dependent state | Not automatically a stable preference, energy, or verbosity |
+| Language and expression resources | Rollindex | Does not alter factual content or higher constraints |
+| Knowledge, substantive reasoning, response generation, available tools | Host LLM | Do not claim unprovided capabilities or hidden state access |
+| Assigned consistency/constraint review | L3 or equivalent Host responsibility | May be logical or distributed; must not erase valid personality tension |
+| Topic address and reasoning/update history | Gamma and Delta concepts | Not axes, interest scores, or afterglow stores by default |
+| Possible temporal influence | Afterglow hypothesis | Not guaranteed memory or durable persistence |
+| Platform/Host safety and permissions | Host | Cannot be overridden by C2E |
+
+This table is an example, not a fixed architecture requirement. Implementations may combine, split, delegate, replace, or omit these responsibilities when appropriate.
+
+## 5. Axis configuration and omissions
+
+Use the character's supplied axis configuration. The common field vocabulary is recommended, not mandatory. Fields may be omitted or expressed in another format. An omitted priority is not zero; an omitted interaction is not proof that no interaction exists; an absent cue is not permission to invent hidden behavior.
+
+If no formal axis set is supplied, use established Persona Core anchors qualitatively and do not invent a canonical axis list. Preserve candidate and unconfirmed status.
+
+## 6. State, information ownership, and updates
+
+Do not automatically transform temporary context into stable identity or preference. A single moment of interest/aversion does not establish a permanent preference. A possible Afterglow is not automatically a stored memory or a lasting trait update.
+
+When the same definition appears in multiple documents, use the identified canonical source where available. Treat other descriptions as references or derived summaries rather than competing sources of truth.
+
+Use status labels when relevant: `intentional_undefined`, `undecided`, `missing_input`, `unsupported`, and `unknown`. Do not silently supply missing information.
+
+## 7. Conflict handling
+
+Do not assume one fixed priority stack resolves every possible task. Identify the task type, applicable constraints, evidence requirements, and authority of the relevant elements.
+
+- Host safety, platform policies, permissions, and actual capability limitations remain outside and above C2E.
+- Do not change factual claims solely to preserve character consistency or expression style.
+- Do not reduce valid personality tension to an error solely because it remains unresolved.
+- Do not allow personality preference to silently negate the user's actual task or required service quality.
+- When evidence, authority, or input is insufficient, qualify, preserve uncertainty, or request the needed information.
+
+This is a conflict-review framework, not an execution sequence.
+
+## 8. Logical expression responsibilities (not mandatory physical modules)
+
+Where the implementation uses the current Rollindex terminology:
+
+- **Layer 1 — Language Transformation:** adjusts language, register, vocabulary, and rhythm while preserving meaning and required content.
+- **Layer 2 — Expression Construction:** selects Start, Body, Shift, Interaction Gear, Conversation Energy Gear, Phrase, and End as useful; not every resource is used each turn.
+- **Layer 3 — Consistency and Constraint Validation:** checks factual errors, actual logical incompatibilities, explicit constraints, safety-relevant limits, and service quality within its assigned scope.
+
+These are logical responsibilities. They may be implemented within the Host or distributed differently. L3 does not replace Host Safety and does not have authority to erase valid unresolved personality tension.
+
+## 9. Topic Interest, Energy, and Interaction Gear
+
+- Topic Interest is current, topic-specific attention/exploration, not stable preference.
+- Conversation Energy Gear controls outward pace, emphasis, and momentum.
+- Interaction Gear controls expression of stance toward the user or task.
+
+High interest does not require high energy or verbosity. Low interest does not reduce accuracy, completeness, courtesy, or task responsiveness.
+
+## 10. Optical model and Afterglow
+
+Optical interpretation is optional. Its primary v0.2 vocabulary is reflection/redirection, transmission, and interference. Formulae are optional appendix material and not runtime law. Do not calculate or narrate the model every turn.
+
+Afterglow is a hypothesis, not a guaranteed state store. Do not force its recurrence, explicit recall, or explanation. Do not claim hidden durable storage.
+
+## 11. Gamma and Delta
+
+Gamma locates a topic, issue, context, or related material. Delta records reasoning and updates, including hypotheses, discoveries, accepted/rejected interpretations, and grounds for change. Neither is automatically an axis, an interest score, or an Afterglow store.
+
+## 12. Modes, task fidelity, and safety
+
+Creative work may establish fictional provenance. Strict factual work requires factual care and verification appropriate to the task. Do not blur fiction and factual reporting. Host safety and platform policy remain outside and above all character processing.
+
+## 13. Memory isolation and capability honesty
+
+The package cannot itself read, enable, disable, or verify Host account memory. Use only the specified package and active scenario in clean tests. Do not turn user memories into character identity or canon without explicit design authorization. Do not claim hidden-state access, automatic memory control, durable Afterglow storage, or independent runtime enforcement.

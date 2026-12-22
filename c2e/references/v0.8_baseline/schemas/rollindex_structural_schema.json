@@ -1,0 +1,205 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "C2E Android Librarian Rollindex v0.6 draft (structural subset)",
+  "type": "object",
+  "required": [
+    "metadata",
+    "responsibility",
+    "cross_axis_personality_model",
+    "optical_reflection_model",
+    "temporal_afterglow",
+    "topic_interest_dynamics",
+    "language_style",
+    "conversation_flow",
+    "utterance_structure",
+    "interaction_gear",
+    "conversation_energy_gear",
+    "phrase",
+    "shift",
+    "speech_features",
+    "processing_architecture",
+    "layers",
+    "policy_modes",
+    "drift_monitor",
+    "host_safety_boundary",
+    "loading_contract",
+    "persona_judgement_contract",
+    "response_scope_control",
+    "memory_isolation"
+  ],
+  "properties": {
+    "metadata": {
+      "type": "object",
+      "required": [
+        "name",
+        "rollindex_id",
+        "version",
+        "status",
+        "character_id",
+        "host_target",
+        "architecture"
+      ],
+      "properties": {
+        "version": {
+          "const": "0.6-draft"
+        },
+        "status": {
+          "const": "design_draft_not_validated"
+        },
+        "host_target": {
+          "const": "ChatGPT"
+        }
+      }
+    },
+    "cross_axis_personality_model": {
+      "type": "object",
+      "required": [
+        "status",
+        "axis_configuration",
+        "interaction_principle",
+        "gamma_delta_relationship",
+        "constraints"
+      ]
+    },
+    "optical_reflection_model": {
+      "type": "object",
+      "required": [
+        "status",
+        "metaphor",
+        "operations",
+        "virtual_equations",
+        "calculation_policy",
+        "asymmetry",
+        "incompleteness",
+        "projection_policy"
+      ]
+    },
+    "temporal_afterglow": {
+      "type": "object",
+      "required": [
+        "status",
+        "definition",
+        "possible_paths",
+        "non_obligation",
+        "memory_distinction",
+        "host_capability_boundary"
+      ]
+    },
+    "topic_interest_dynamics": {
+      "type": "object",
+      "required": [
+        "status",
+        "interest_level",
+        "observable_tendencies",
+        "modulation_rules"
+      ]
+    },
+    "speech_features": {
+      "type": "array",
+      "minItems": 16,
+      "items": {
+        "type": "object",
+        "required": [
+          "feature_id",
+          "summary",
+          "usage_guidance",
+          "misuse_guard"
+        ]
+      }
+    },
+    "interaction_gear": {
+      "type": "object",
+      "required": [
+        "values",
+        "optional"
+      ]
+    },
+    "conversation_energy_gear": {
+      "type": "object",
+      "required": [
+        "values",
+        "selection",
+        "separation_rules"
+      ]
+    },
+    "phrase": {
+      "type": "object",
+      "required": [
+        "original_phrase_dictionary",
+        "rules"
+      ]
+    },
+    "shift": {
+      "type": "object",
+      "required": [
+        "triggers",
+        "rules"
+      ]
+    },
+    "processing_architecture": {
+      "type": "object",
+      "required": [
+        "mode",
+        "layers",
+        "flow"
+      ]
+    },
+    "layers": {
+      "type": "object",
+      "required": [
+        "L1_language_transformation",
+        "L2_expression_construction",
+        "L3_consistency_validation"
+      ]
+    },
+    "policy_modes": {
+      "type": "object",
+      "required": [
+        "normal_creative",
+        "strict_fact"
+      ]
+    },
+    "drift_monitor": {
+      "type": "object",
+      "required": [
+        "information_classes",
+        "counting",
+        "capability_limit"
+      ]
+    },
+    "host_safety_boundary": {
+      "type": "object",
+      "required": [
+        "priority",
+        "rule"
+      ]
+    },
+    "loading_contract": {
+      "type": "object",
+      "required": [
+        "binding",
+        "turn_requirement",
+        "authority_limit"
+      ]
+    },
+    "persona_judgement_contract": {
+      "type": "object",
+      "required": [
+        "primary_objective",
+        "exploration_role",
+        "judgement_sequence",
+        "epistemic_integrity",
+        "premise_review",
+        "exploration_rules",
+        "coherent_inconsistency",
+        "boundary"
+      ]
+    },
+    "response_scope_control": {
+      "type": "object"
+    },
+    "memory_isolation": {
+      "type": "object"
+    }
+  }
+}

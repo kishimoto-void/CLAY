@@ -1,0 +1,36 @@
+C2E v0.9-draft — ChatGPT-side supplementary review validation
+Date: 2026-12-11
+Scope: package structure and static warning behavior only; no live Host behavior executed.
+
+1. Package validator
+PASS: active v0.9 files are present; all YAML and JSON files parse.
+PASS: Android Librarian AL-01..AL-16, 10 Phrase entries, Interaction Gear=['Soft', 'Neutral', 'Normal', 'Inquiry', 'Assertive'], Conversation Energy Gear=['Calm', 'Balanced', 'Lively', 'Intense'].
+PASS: 14 original, 7 scope, 15 judgement, 15 cross-axis, 11 optical, 17 boundary synthetic cases.
+PASS: flexible axis omissions, generic boundary contract, 6 boundary-warning fixtures, formula appendix policy, and manifest hashes.
+INFO: 1 explicit structured component/interface contract record found for warning review; package-level references are excluded.
+LIMIT: This does not validate live behavior, psychological claims, formula validity, cross-Host equivalence, or Afterglow persistence.
+
+2. Boundary JSON CLI smoke tests
+- empty boundary contract: exit=0
+WARN: boundary-json: no substantive boundary-contract content is supplied; record is accepted but difficult to interpret
+WARN: boundary-json: neither purpose nor responsibility is stated; role identification is weak
+- sparse responsibility contract: exit=0
+(no warnings)
+- custom extension: exit=0
+WARN: boundary-json: unknown/custom contract field(s) ['custom_protocol']; custom fields are valid, please confirm these are not typos
+
+3. Axis JSON CLI smoke tests
+- detailed but no descriptive content: exit=0
+WARN: axis-json: axis is identifiable but has no function; interpretation may drift
+WARN: axis-json: definition_status is detailed but no descriptive axis content is supplied
+- partial but sparse: exit=0
+(no warnings)
+- sparse with many fields: exit=0
+(no warnings)
+
+4. Interpretation limits
+- YAML/JSON parsing, static warning fixture expectations, validator exit status, and manifest hashes are checked.
+- Warning fixtures are synthetic tests of the validator, not LLM behavior tests.
+- One Rollindex expression-responsibility record is checked; the package-level boundary_contract index is intentionally excluded from record warning checks.
+- BND-MT-01..04 and BND-11..13 are test designs, not executed multi-turn Host results.
+- No claims are made about psychological validity, formula validity, Afterglow persistence, or cross-Host equivalence.

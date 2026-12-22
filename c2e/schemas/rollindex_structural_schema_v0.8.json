@@ -1,0 +1,130 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "C2E Rollindex v0.8 draft (structural subset)",
+  "type": "object",
+  "required": [
+    "metadata",
+    "responsibility",
+    "cross_axis_personality_model",
+    "optical_reflection_model",
+    "temporal_afterglow",
+    "topic_interest_dynamics",
+    "language_style",
+    "conversation_flow",
+    "utterance_structure",
+    "interaction_gear",
+    "conversation_energy_gear",
+    "phrase",
+    "speech_features",
+    "processing_architecture",
+    "layers",
+    "policy_modes",
+    "drift_monitor",
+    "host_safety_boundary",
+    "loading_contract",
+    "persona_judgement_contract",
+    "response_scope_control",
+    "memory_isolation",
+    "boundary_contract"
+  ],
+  "properties": {
+    "metadata": {
+      "type": "object",
+      "required": [
+        "name",
+        "rollindex_id",
+        "version",
+        "status",
+        "character_id",
+        "host_target",
+        "architecture"
+      ],
+      "properties": {
+        "version": {
+          "const": "0.8-draft"
+        },
+        "status": {
+          "const": "design_draft_not_validated"
+        }
+      }
+    },
+    "cross_axis_personality_model": {
+      "type": "object",
+      "required": [
+        "status",
+        "axis_configuration",
+        "interaction_principle",
+        "gamma_delta_relationship",
+        "constraints",
+        "boundary_contract_reference"
+      ],
+      "properties": {
+        "axis_configuration": {
+          "type": "object",
+          "required": [
+            "count",
+            "types",
+            "fields",
+            "recommended_fields",
+            "omission_policy"
+          ]
+        }
+      }
+    },
+    "optical_reflection_model": {
+      "type": "object",
+      "required": [
+        "status",
+        "metaphor",
+        "operations",
+        "virtual_equations",
+        "calculation_policy",
+        "asymmetry",
+        "incompleteness",
+        "projection_policy",
+        "formula_policy"
+      ]
+    },
+    "boundary_contract": {
+      "type": "object",
+      "required": [
+        "specification",
+        "status",
+        "principles",
+        "contract_fields",
+        "information_status",
+        "conflict_handling"
+      ]
+    },
+    "speech_features": {
+      "type": "array",
+      "minItems": 16,
+      "items": {
+        "type": "object",
+        "required": [
+          "feature_id",
+          "summary",
+          "usage_guidance",
+          "misuse_guard"
+        ]
+      }
+    },
+    "interaction_gear": {
+      "type": "object",
+      "required": [
+        "values",
+        "optional"
+      ]
+    },
+    "conversation_energy_gear": {
+      "type": "object",
+      "required": [
+        "values",
+        "selection",
+        "separation_rules"
+      ]
+    }
+  },
+  "additionalProperties": true,
+  "description": "Structural requirements for the active Android Librarian Rollindex v0.8-draft instance. This schema is not a universal C2E module list or a requirement that every C2E character use these sections. Other C2E configurations may use different optional structures."
+}

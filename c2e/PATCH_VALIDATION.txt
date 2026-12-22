@@ -1,0 +1,48 @@
+Historical snapshot: this report records validation immediately after the MUSE patch and before the ChatGPT-side supplementary review. Its 14-boundary-case count and axis threshold checks describe that earlier snapshot. For the current package state, use `CHATGPT_REVIEW_VALIDATION.txt` and rerun `python tools/validate_package.py`.
+
+C2E v0.9-draft minimal patch — patch validation record
+Date: 2026-12-11
+Scope: Muse-patched copy only. Original VALIDATION_REPORT.txt is unchanged.
+
+1. Package validator (Muse-patched copy)
+$ python3 tools/validate_package.py
+PASS: active v0.9 files are present; all YAML and JSON files parse.
+PASS: Android Librarian AL-01..AL-16, 10 Phrase entries, Interaction Gear=['Soft', 'Neutral', 'Normal', 'Inquiry', 'Assertive'], Conversation Energy Gear=['Calm', 'Balanced', 'Lively', 'Intense'].
+PASS: 14 original, 7 scope, 15 judgement, 15 cross-axis, 11 optical, 14 boundary synthetic cases.
+PASS: flexible axis omissions, generic boundary contract, formula appendix policy, and manifest hashes.
+LIMIT: This does not validate live behavior, psychological claims, formula validity, cross-Host equivalence, or Afterglow persistence.
+EXIT: 0
+
+2. Warning-layer checks (--check-axis-json; WARN never fails)
+- empty axis: {}
+  -> WARN: axis-json: axis has none of id/name/label/function; it is not identifiable (accepted under the B approach, but please confirm this is intentional) (EXIT 0)
+- unknown field: {"name":"Curiosity","function":"explore","fuction":"typo"}
+  -> WARN: axis-json: unknown/custom axis field(s) ['fuction']; custom fields are valid, please confirm these are not typos (EXIT 0)
+- detailed but sparse: {"name":"Curiosity","function":"explore","definition_status":"detailed"}
+  -> WARN: axis-json: definition_status is detailed but only 2 descriptive field(s) are filled (EXIT 0)
+- identifiable sparse: {"name":"Curiosity","function":"explore","definition_status":"sparse"}
+  -> (no WARN) (EXIT 0)
+
+3. Active-data formula grep
+Pattern: W_i = | E_jump( | rho_( | R_a = | T_a = | approximate
+Files: data/Android_Librarian_PersonaCore_TestSeed_v0.6.yaml, data/C2E_Android_Librarian_Rollindex_v0.8-draft.yaml
+Result: no matches (grep EXIT 1). Formula bodies and approximate-calculation
+allowance wording are no longer restated in active data; see optical appendix.
+
+4. YAML/JSON parsing
+Covered by the package validator above (all YAML and JSON files parse).
+
+LIMIT: This validates package structure, syntax, warning behaviour, and
+manifest hashes only. It does not validate live Host behaviour, psychological
+claims, formula validity, cross-Host equivalence, or Afterglow persistence.
+The multi-turn boundary cases BND-MT-01..04 are case designs; they have
+not been run against a live Host in this patch validation.
+
+
+5. Independent patch application and verification in the ChatGPT working environment
+- The supplied unified diff was applied cleanly to a separate copy of the v0.9-draft package. The original v0.9-draft directory and ZIP were not modified.
+- The manifest entry supplied for PATCH_VALIDATION.txt expected 2414 bytes / SHA-256 0a76a8776f81a3a2845cec9219378a3f4b0c78b435387b0a1caedd1ae1f95051. The file produced by applying the supplied diff here was 2402 bytes, with a different SHA-256. This is a metadata discrepancy in that one generated report file; all other pre-existing and modified file entries matched.
+- The PATCH_VALIDATION.txt manifest entry was recalculated against the applied file. The package validator was then rerun; results are recorded in the accompanying delivery summary.
+- Axis warning smoke checks: empty axis, unknown field, and inconsistent detailed status produce WARN without failing; a sparse but identifiable name+function axis is accepted without warning.
+
+Verification scope remains structural only. No live Host behaviour, psychological validity, cross-Host equivalence, or Afterglow persistence is established by these checks.

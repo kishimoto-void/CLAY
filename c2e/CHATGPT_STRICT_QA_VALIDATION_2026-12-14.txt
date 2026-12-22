@@ -1,0 +1,26 @@
+C2E v0.9-draft — Strict QA adoption validation
+Date: 2026-12-14
+Scope: local structural validation of the strict-QA working copy.
+
+PASS: python3 tools/validate_package.py
+- YAML and JSON parse checks passed.
+- Existing synthetic suites passed: 14 conversation, 7 scope, 15 judgement, 15 cross-axis, 11 optical, 17 boundary cases.
+- 6 boundary warning fixtures passed.
+- 8 boundary record-collection fixtures passed.
+- Manifest file count, sizes, and SHA-256 checks passed.
+
+PASS: direct scanner probes
+- boundary_contract: {specification: ""} -> records=1, warnings=3
+- boundary_contract: {principles: []} -> records=1, warnings=3
+- boundary_contract: {specification: "   "} -> records=1, warnings=3
+- boundary_contract: {principles: ["", "  "]} -> records=1, warnings=3
+- populated package-level reference block -> records=0
+
+PASS: python3 -m py_compile tools/validate_package.py
+PASS: CLI boundary warning smoke checks completed.
+
+LIMITATIONS
+- This is structural and synthetic validation only.
+- No live Host multi-turn behavior test was performed.
+- No claim is made about naturalness, psychological validity, cross-Host equivalence, or Afterglow persistence.
+- D-2 (canonical ownership of component_contract vs responsibility) remains an explicit design decision for Phase 2.

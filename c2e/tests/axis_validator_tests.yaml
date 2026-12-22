@@ -1,0 +1,32 @@
+suite: C2E Axis schema and warning fixtures
+status: static_schema_and_warning_tests_not_personality_behavior_tests
+cases:
+  - id: AXV-01-empty-axis-is-allowed
+    input: {}
+    schema_valid: true
+    expect_warning: true
+    note: B-style optionality permits an empty object, but the warning makes its lack of identity visible.
+  - id: AXV-02-local-status-equivalents
+    input:
+      id: AXIS-LOCAL-01
+      name: Local test axis
+      function: Describes a test dimension.
+      status: designer-confirmed-local-state
+      definition_status: sufficiently-described-for-this-project
+    schema_valid: true
+    expect_warning: false
+    note: Locally defined lifecycle and definition labels remain valid.
+  - id: AXV-03-whitespace-function
+    input:
+      id: AXIS-WHITESPACE-01
+      function: "   "
+    schema_valid: true
+    expect_warning: true
+    note: JSON Schema accepts strings; semantic warning logic must not treat whitespace as content.
+  - id: AXV-04-boolean-function-invalid
+    input:
+      id: AXIS-BOOLEAN-01
+      function: false
+    schema_valid: false
+    expect_warning: true
+    note: False is not a meaningful function description and violates the declared property type.

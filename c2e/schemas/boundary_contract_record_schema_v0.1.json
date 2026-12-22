@@ -1,0 +1,101 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "C2E Generic Boundary Contract Record — flexible field vocabulary",
+  "description": "All fields are optional guidance. Do not require a fixed contract shape or architecture. A sparse structured record may be accepted when it communicates a purpose or responsibility. Validators may issue non-blocking warnings for empty/unidentifiable records or possible field typos. Prose and custom formats remain valid; custom properties are allowed.",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Optional stable identifier."
+    },
+    "name": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Optional readable name."
+    },
+    "label": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Optional readable label."
+    },
+    "purpose": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Why the element or contract exists."
+    },
+    "responsibility": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "What the element is accountable for."
+    },
+    "authority": {
+      "description": "Decisions or changes the element may make; optional where no decision authority applies."
+    },
+    "boundary": {
+      "description": "Scope limits, exclusions, or non-responsibilities."
+    },
+    "handoff": {
+      "description": "Information, result, or unresolved issue passed onward."
+    },
+    "inputs": {
+      "description": "Optional input description."
+    },
+    "outputs": {
+      "description": "Optional output description."
+    },
+    "dependencies": {
+      "description": "Optional dependencies."
+    },
+    "state_scope": {
+      "description": "Optional state lifetime/scope."
+    },
+    "persistence": {
+      "description": "Optional persistence semantics."
+    },
+    "constraints": {
+      "description": "Optional constraints."
+    },
+    "fallback": {
+      "description": "Optional absence/failure behavior."
+    },
+    "availability": {
+      "description": "Optional availability status."
+    },
+    "owner": {
+      "description": "Optional canonical information owner."
+    },
+    "references": {
+      "description": "Optional canonical references."
+    },
+    "status": {
+      "description": "Optional local status."
+    },
+    "status_basis": {
+      "description": "Optional basis/provenance for status assignment."
+    },
+    "description": {
+      "description": "Optional prose description."
+    },
+    "notes": {
+      "description": "Optional explanatory notes."
+    },
+    "record_type": {
+      "description": "Optional record type marker."
+    },
+    "custom_fields": {
+      "description": "Optional container for implementation-specific fields."
+    }
+  },
+  "additionalProperties": true
+}

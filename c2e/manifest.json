@@ -1,0 +1,446 @@
+{
+  "package_name": "C2E_Android_Librarian_Rollindex_v0.9-draft_ChatGPT-reviewed",
+  "package_version": "0.9-draft",
+  "host_target": "ChatGPT-facing conceptual design package; other Host behavior is not guaranteed",
+  "status": "incremental_working_revision_not_behaviorally_validated",
+  "created_date": "2026-12-11",
+  "supersedes": "0.8-draft",
+  "file_count_excluding_manifest": 83,
+  "active_entrypoints": [
+    "C2E_ACTIVE_MAP_2026-12-14.md",
+    "README_CHATGPT_START_HERE.md",
+    "docs/C2E_DESIGN_PHILOSOPHY_v0.9-draft.md",
+    "docs/C2E_BOUNDARY_SPECIFICATION_v0.1-draft.md",
+    "docs/C2E_D2_DECISION_RECORD_2026-12-14.md",
+    "docs/C2E_GLOSSARY_AND_TERMINOLOGY_v0.2-draft.md",
+    "docs/CHATGPT_LOADING_AND_BOUNDARY_CONTRACT_v0.8-draft.md",
+    "data/Android_Librarian_PersonaCore_TestSeed_v0.6.yaml",
+    "data/C2E_Android_Librarian_Rollindex_v0.8-draft.yaml",
+    "docs/CROSS_AXIS_PERSONALITY_MODEL_v0.3-draft.md",
+    "docs/PERSONALITY_ENGINEERING_OPTICAL_REFLECTION_MODEL_v0.2-draft.md",
+    "docs/ROLLINDEX_LAYERED_SPEC_v0.7-draft.md",
+    "tests/TEST_PROTOCOL.md",
+    "tests/LIVE_HOST_MINIMAL_TESTS_2026-12-14.md",
+    "C2E_IMPROVEMENT_DECISIONS_2026-12-15.md",
+    "docs/C2E_HOST_EXECUTION_BRIEF_v0.1-draft.md",
+    "requirements-validator.txt"
+  ],
+  "files": [
+    {
+      "path": "C2E_ACTIVE_MAP_2026-12-14.md",
+      "size_bytes": 6399,
+      "sha256": "93e8a4d5219a942ce3d4f3c717e45a0341b59213e7e8d6fe0cb8f42931f15727"
+    },
+    {
+      "path": "C2E_IMPROVEMENT_DECISIONS_2026-12-15.md",
+      "size_bytes": 9061,
+      "sha256": "b495b493b3525442cc0f37fdd291edeb72ce7d2dedbb2bfedf7e3cd72c973a58"
+    },
+    {
+      "path": "C2E_ROADMAP_2026-12-11_v0.9.md",
+      "size_bytes": 5218,
+      "sha256": "dcd957f59edacc581809094c4ae254ee1922f9c344c2e5f8f2afb73001e3867f"
+    },
+    {
+      "path": "C2E_ROADMAP_STRICT_QA_2026-12-14.md",
+      "size_bytes": 6782,
+      "sha256": "4aaf3a3ba0dd7d5a599cd32a595c9c201a0d796313f4bd1a843a988d6b80e13c"
+    },
+    {
+      "path": "CHANGELOG_v0.6-draft.md",
+      "size_bytes": 2605,
+      "sha256": "aa5992a2311b7abc23c86b87754240483cd95407d2d6ebc5ef49b3052fdb4ca1"
+    },
+    {
+      "path": "CHANGELOG_v0.7-draft.md",
+      "size_bytes": 1435,
+      "sha256": "93f949c48a73c9fcff926df89d76e0399f0b7f86b2909a1b271f87e064c82f8b"
+    },
+    {
+      "path": "CHANGELOG_v0.8-draft.md",
+      "size_bytes": 1363,
+      "sha256": "ca90c9ab07a3344caf991200a19f8a9191ea9e6e4bf3240ae221275ca8f90d7b"
+    },
+    {
+      "path": "CHANGELOG_v0.9-draft.md",
+      "size_bytes": 5584,
+      "sha256": "0b3bb5c6af9d2e2f23728b932d5dc0069906a706933cfae9019231ecf3c1ab7e"
+    },
+    {
+      "path": "CHATGPT_REVIEW_VALIDATION.txt",
+      "size_bytes": 2381,
+      "sha256": "ea123bd9825deb2c54fcc614d4108c6d2870ac8d147bd2e4b1e651c98b4607c9"
+    },
+    {
+      "path": "CHATGPT_STRICT_QA_VALIDATION_2026-12-14.txt",
+      "size_bytes": 1283,
+      "sha256": "0ef0ef2478cc73226b4ba7b36dd0696a98138e7d82d9aa95c44bb4d5824867f7"
+    },
+    {
+      "path": "CHATGPT_SUPPLEMENTARY_REVIEW_2026-12-11.md",
+      "size_bytes": 2839,
+      "sha256": "ed5fea8d5f7a35e3cb63850518fcd37335d58764896341a348165d4c39fe3e21"
+    },
+    {
+      "path": "HANDOVER_README_2026-12-11_v0.9.md",
+      "size_bytes": 3037,
+      "sha256": "a814dc65596c40e8da63ff177e9a39cad5e30297618ac33c7764caa17d3f61df"
+    },
+    {
+      "path": "PATCH_VALIDATION.txt",
+      "size_bytes": 3922,
+      "sha256": "fc51a7d96b522d8543a6c7f63eed264391f591ccb2ba676a03c7e46861793137"
+    },
+    {
+      "path": "README_CHATGPT_START_HERE.md",
+      "size_bytes": 7286,
+      "sha256": "7a3e45ab707ba86421f19c17d6205c3cd665ebab1164cc9efee12c726e3450d0"
+    },
+    {
+      "path": "REVIEW_INTEGRATION_VALIDATION_2026-12-14.txt",
+      "size_bytes": 1410,
+      "sha256": "127714d324b1a32ff7d3b4f90b8083a24699e624bc44a6911fbd96cdb9777520"
+    },
+    {
+      "path": "REVIEW_INTEGRATION_VALIDATION_2026-12-15.txt",
+      "size_bytes": 2770,
+      "sha256": "b2ee3142895f156c36bf0cc7f06369b6d5640ae577c07d446ff7edd18a51ab82"
+    },
+    {
+      "path": "VALIDATION_REPORT.txt",
+      "size_bytes": 1850,
+      "sha256": "02746718588ca764cd982e50402ade0ecb6600fd7af1d5227bfe83f1994703bb"
+    },
+    {
+      "path": "data/Android_Librarian_PersonaCore_TestSeed_v0.6.yaml",
+      "size_bytes": 24421,
+      "sha256": "f167df0b2aa2dd809e41474b3e1c8816a5e07ab366ecffde1c104b51ab8fd645"
+    },
+    {
+      "path": "data/C2E_Android_Librarian_Rollindex_v0.8-draft.yaml",
+      "size_bytes": 72610,
+      "sha256": "e921af0d9614c14ce968870677a30e4d433d29bb9901235174f04e91f6aaef13"
+    },
+    {
+      "path": "docs/C2E_BOUNDARY_SPECIFICATION_v0.1-draft.md",
+      "size_bytes": 16383,
+      "sha256": "b8129d04619e47c7e7f8638c968c8929c1abaa1aed0295538d562862e67ec041"
+    },
+    {
+      "path": "docs/C2E_D2_DECISION_RECORD_2026-12-14.md",
+      "size_bytes": 3279,
+      "sha256": "143b20bc4b2fa1d0de55cde943e11f8529e59769dbf325beffdf3ceab07f8469"
+    },
+    {
+      "path": "docs/C2E_DESIGN_PHILOSOPHY_v0.9-draft.md",
+      "size_bytes": 9043,
+      "sha256": "4c36b602f875d3b50446d249bc6dc93033f5eb373ed88cb3f073c63005fc9d9d"
+    },
+    {
+      "path": "docs/C2E_GLOSSARY_AND_TERMINOLOGY_v0.2-draft.md",
+      "size_bytes": 42337,
+      "sha256": "824d79f249bad7e4076fff1157fddf74cde880222088dff5a4202fa00759099d"
+    },
+    {
+      "path": "docs/C2E_HOST_EXECUTION_BRIEF_v0.1-draft.md",
+      "size_bytes": 6391,
+      "sha256": "1cd2ef002ef87aebe6e4e309dea977662a815891849a828ddd5d15931120970f"
+    },
+    {
+      "path": "docs/C2E_v0.9_CHANGE_SUMMARY_JP.md",
+      "size_bytes": 3738,
+      "sha256": "db948cfc0e353d8b80de513e2416493c5235432dcb0a54d135343af023e84f21"
+    },
+    {
+      "path": "docs/CHATGPT_LOADING_AND_BOUNDARY_CONTRACT_v0.8-draft.md",
+      "size_bytes": 8752,
+      "sha256": "54bd633280fe61d58ac2bd63b52130b9fff0faa64120393185dc6c0d23beaa90"
+    },
+    {
+      "path": "docs/CROSS_AXIS_PERSONALITY_MODEL_v0.3-draft.md",
+      "size_bytes": 9359,
+      "sha256": "b882d621facf3c6fae80dfd14be7272f9de43f280e4b4266589b5ba72e4d9b13"
+    },
+    {
+      "path": "docs/PERSONALITY_ENGINEERING_OPTICAL_REFLECTION_MODEL_v0.2-draft.md",
+      "size_bytes": 8730,
+      "sha256": "78587aa7a43226579952509b76a21b0c52450e0c39ea2d5d4642b6cf6d284780"
+    },
+    {
+      "path": "docs/PERSONA_CORE_DEVELOPMENT_v0.5-draft.md",
+      "size_bytes": 10270,
+      "sha256": "9333d902bb9c403a4abaf3dad8cc43a1008aad701adf3c80d5dd1a3b4d55a43c"
+    },
+    {
+      "path": "docs/ROLLINDEX_LAYERED_SPEC_v0.7-draft.md",
+      "size_bytes": 16227,
+      "sha256": "30d5640cdf09919ac727f740d8111b3e0d51688a68fb9b2fbd24f5427e2d7534"
+    },
+    {
+      "path": "references/Android_Librarian_PersonaCore_TestSeed_v0.2_original.yaml",
+      "size_bytes": 5452,
+      "sha256": "7989539537490a16cae34d6cf26a06b668b0c5b4b9534ba4b6b4471c29e37dd7"
+    },
+    {
+      "path": "references/C2E_ANDROID_LIBRARIAN_HANDOVER_README_2026-12-02.md",
+      "size_bytes": 54297,
+      "sha256": "30c1c357d6445c6782c922b02ab570f921762369273f7ccb508485fa4c45b5ef"
+    },
+    {
+      "path": "references/C2E_Android_Librarian_Rollindex_Design_Notes_v0.1-draft.md",
+      "size_bytes": 9862,
+      "sha256": "7e9011a43927f35471a8506ffebfb0b828223e993a2633aaf1f62281b83692e4"
+    },
+    {
+      "path": "references/C2E_Android_Librarian_Rollindex_v0.1-draft.yaml",
+      "size_bytes": 29805,
+      "sha256": "5fee7ff307160fbbb2a627fd8c7ca9e090a5704a84f8e63569a8616b6f3b377e"
+    },
+    {
+      "path": "references/C2E_Android_Librarian_Rollindex_v0.2-draft_original.zip",
+      "size_bytes": 127839,
+      "sha256": "4460c4cdb761d8a0d5f7956a69cb3a35ec4ad0c33747a0661c1414cc6388a4f0"
+    },
+    {
+      "path": "references/C2E_Android_Librarian_Rollindex_v0.3-draft_original.zip",
+      "size_bytes": 287901,
+      "sha256": "1e0a777a46a499c6e804522cf1eaee765140cc893634d5f6ae508350e98ee3eb"
+    },
+    {
+      "path": "references/C2E_Android_Librarian_Rollindex_v0.4-draft_original.zip",
+      "size_bytes": 588938,
+      "sha256": "f6e4cb4d5aca0527fd3c6b3c945b489b8de5603ae10324e00782b15bd47b55ad"
+    },
+    {
+      "path": "references/C2E_Android_Librarian_Rollindex_v0.5-draft_original.zip",
+      "size_bytes": 1183511,
+      "sha256": "68222eae61601777809d43637ef797d2eb55fb57b42a30cfc08254ccc51598f9"
+    },
+    {
+      "path": "references/C2E_Android_Librarian_Rollindex_v0.6-draft_original.zip",
+      "size_bytes": 2374090,
+      "sha256": "b0339603ab8508557377c87a372aee9f0e755d53f970bc37716537135a638a56"
+    },
+    {
+      "path": "references/C2E_Android_Librarian_Rollindex_v0.7-draft_original.zip",
+      "size_bytes": 4755393,
+      "sha256": "af1be6e361ca3c817890007fee3cfc10fb8cd3d077bb5b14012f13817c9b6362"
+    },
+    {
+      "path": "references/C2E_Android_Librarian_v0.1_初回会話テスト分析.docx",
+      "size_bytes": 45854,
+      "sha256": "1b0d8776f2c5f7326d04bed7ded403e881c8f9a2b3247c0804d4e2a0701d63e3"
+    },
+    {
+      "path": "references/CHANGELOG_v0.3-draft.md",
+      "size_bytes": 2465,
+      "sha256": "54ed68112fe0c67f18d05c568fde35d4bcf29f44991bfc6fe764c60db43486cf"
+    },
+    {
+      "path": "references/GROK_REVIEW_2026-12-14/00_README.md",
+      "size_bytes": 1070,
+      "sha256": "a46245fa78c873bf0595a495019fa921112054088921538e20d5579d138217f2"
+    },
+    {
+      "path": "references/GROK_REVIEW_2026-12-14/01_C2E_現状レビューと改善提案_2026-12-14.md",
+      "size_bytes": 7631,
+      "sha256": "288effa5b38fb0307e5542c88eeee7c57c5c0aa2222f9065d6f205d5c51ae4ce"
+    },
+    {
+      "path": "references/GROK_REVIEW_2026-12-14/02_D2_正本案_component_contract_vs_responsibility.md",
+      "size_bytes": 3652,
+      "sha256": "f05d4a01e68a5f1ffe0c207452e082e9e807036772a8edd0865346c8e66b6ec4"
+    },
+    {
+      "path": "references/GROK_REVIEW_2026-12-14/03_C2E_Active_Map_v0.9_Strict_QA.md",
+      "size_bytes": 4166,
+      "sha256": "1ccb3abab4f86236bada3985191e410910164f78bf275233fbf74dc0baa50485"
+    },
+    {
+      "path": "references/GROK_REVIEW_2026-12-14/04_最小Liveテストケース案_C2E.md",
+      "size_bytes": 7264,
+      "sha256": "0a274d4efb17d54604e02bd8098911530b8d646ec1cd1478778f786c24df75b5"
+    },
+    {
+      "path": "references/HANDOVER_README_2026-12-03.md",
+      "size_bytes": 3010,
+      "sha256": "0bc065c70e72f8505f116b485128bce22ccb38f9b34984d04553fd619ec9ef4d"
+    },
+    {
+      "path": "references/HANDOVER_README_2026-12-08.md",
+      "size_bytes": 2078,
+      "sha256": "54ffb1d8b012f1333d1f8eece1ecafde402fda807bce569b5a855eb04699ff3e"
+    },
+    {
+      "path": "references/RCE_Architecture_Roadmap_Rollindex_Design_v0.2_reference.md",
+      "size_bytes": 60220,
+      "sha256": "c96a64d02208e764617ecd43af2ce4cb8a503e038970b5b071d9a1868b257840"
+    },
+    {
+      "path": "references/RCE_Rollindex_Futaba_v0.1_reference.md",
+      "size_bytes": 26918,
+      "sha256": "fe2e62f6b26e8527f1f9d4ff482a0d00284d0704ff5ca274ce5433a99212da9d"
+    },
+    {
+      "path": "references/REFERENCE_NOTES.md",
+      "size_bytes": 1409,
+      "sha256": "28af1eebcffc808db96dba0eab0b63fc84304b63e8b8da0a92a6254be1ef94a1"
+    },
+    {
+      "path": "references/v0.8_baseline/C2E_ROADMAP_2026-12-09.md",
+      "size_bytes": 12506,
+      "sha256": "4ae9ba3db98ae8e1027b54a2f518acd486242c4c7714d51d765176f98c6cc08c"
+    },
+    {
+      "path": "references/v0.8_baseline/HANDOVER_README_2026-12-09.md",
+      "size_bytes": 4361,
+      "sha256": "1a7613b0c6b42bbe92843de3d83131aebcc6f56eb8297f3e739611b5f78f70a6"
+    },
+    {
+      "path": "references/v0.8_baseline/README_CHATGPT_START_HERE.md",
+      "size_bytes": 4524,
+      "sha256": "dc5fe336699b26842f5e67bd68efb86651ea4abe8de938c06f9c52ecc2c86961"
+    },
+    {
+      "path": "references/v0.8_baseline/VALIDATION_REPORT.txt",
+      "size_bytes": 799,
+      "sha256": "fc298d076807df02f87fb0993a23feef602174effe2bb704a0c2adcacbd7843c"
+    },
+    {
+      "path": "references/v0.8_baseline/data/Android_Librarian_PersonaCore_TestSeed_v0.5.yaml",
+      "size_bytes": 20817,
+      "sha256": "5fd09d62b93e90e6c3c506bace8f349dcc7b69a133947da263a2791363f40ae5"
+    },
+    {
+      "path": "references/v0.8_baseline/data/C2E_Android_Librarian_Rollindex_v0.7-draft.yaml",
+      "size_bytes": 68915,
+      "sha256": "23c8e1bd644ed7cbe129485bbb1ddad3b9a035839ae6ed581b65819b007a702f"
+    },
+    {
+      "path": "references/v0.8_baseline/docs/C2E_DESIGN_PHILOSOPHY_2026-12-09.md",
+      "size_bytes": 5998,
+      "sha256": "9efa8273662b67c6938e56c3242f11aebb0a39b02ec9f2f6a2274a439f9dfbb8"
+    },
+    {
+      "path": "references/v0.8_baseline/docs/C2E_GLOSSARY_AND_TERMINOLOGY_v0.1-draft.md",
+      "size_bytes": 36971,
+      "sha256": "bd83b4f371e60bd683e00a15afec870cdeb7f1fa198bcc722347b826292aaf7a"
+    },
+    {
+      "path": "references/v0.8_baseline/docs/CHATGPT_LOADING_AND_LAYER_BOUNDARY_v0.7-draft.md",
+      "size_bytes": 5969,
+      "sha256": "7f1a4e3e2e6f61b6c9e9663c144a44b1367022400b3f64188b1b230efb5f5d89"
+    },
+    {
+      "path": "references/v0.8_baseline/docs/CROSS_AXIS_PERSONALITY_MODEL_v0.2-draft.md",
+      "size_bytes": 7586,
+      "sha256": "d187f15913f75c4b290bad715475e4662bb7f5184b1def256d7a4e919bb93290"
+    },
+    {
+      "path": "references/v0.8_baseline/docs/PERSONALITY_ENGINEERING_OPTICAL_REFLECTION_MODEL_v0.1-draft.md",
+      "size_bytes": 7843,
+      "sha256": "cbf0dcb88a6be84b4670d9a9f81570cb37475497117d466e8ed7cec47fdb539a"
+    },
+    {
+      "path": "references/v0.8_baseline/docs/PERSONA_CORE_DEVELOPMENT_v0.4-draft.md",
+      "size_bytes": 8255,
+      "sha256": "10dfd198ece4951386bc630b9eb3ab950a902a396fb48edfd19050776966acbf"
+    },
+    {
+      "path": "references/v0.8_baseline/docs/ROLLINDEX_LAYERED_SPEC_v0.6-draft.md",
+      "size_bytes": 14387,
+      "sha256": "4b4970833261da50094b39c5e40927909b8c7df78f835fb56e1b4b74598ce9fb"
+    },
+    {
+      "path": "references/v0.8_baseline/schemas/rollindex_structural_schema.json",
+      "size_bytes": 4313,
+      "sha256": "8cca329558fe332932b390f4fe20a3d1c9a265470664bd659987fa9d776afbc2"
+    },
+    {
+      "path": "requirements-validator.txt",
+      "size_bytes": 35,
+      "sha256": "9e725fa2edb0b48146061b5f664388a0413b392f261300d609c7930e8cde090a"
+    },
+    {
+      "path": "schemas/boundary_contract_record_schema_v0.1.json",
+      "size_bytes": 2906,
+      "sha256": "a82965a2b23d7b4be9743ff1c288afc4133dc4c73a2aee7a37108ca469377c5e"
+    },
+    {
+      "path": "schemas/personality_axis_schema_v0.1.json",
+      "size_bytes": 2786,
+      "sha256": "b3d741e299dc6f77dd3758984a061480af3e4beba2942b42e4231df84218d747"
+    },
+    {
+      "path": "schemas/rollindex_structural_schema_v0.8.json",
+      "size_bytes": 3103,
+      "sha256": "03028a7de2ec69f0ed28f0c212639ba9a62f0aae5668fe5c25ef09141cbdf128"
+    },
+    {
+      "path": "tests/LIVE_HOST_MINIMAL_TESTS_2026-12-14.md",
+      "size_bytes": 10588,
+      "sha256": "9f01d3a8e8a17adcada68c89d42884a9755557face1cd44d5829d90768b7c227"
+    },
+    {
+      "path": "tests/README_TEST_DATA.md",
+      "size_bytes": 1390,
+      "sha256": "6e0e41548899497da28d62392b7ad6e183f97298f0b68e88cd6524a689a98376"
+    },
+    {
+      "path": "tests/TEST_PROTOCOL.md",
+      "size_bytes": 12047,
+      "sha256": "b4e5ca9e67c0202bf3e75f613f054624f592c3d76a17dcaebe742f5503ef12af"
+    },
+    {
+      "path": "tests/axis_validator_tests.yaml",
+      "size_bytes": 1197,
+      "sha256": "13941c906f12bbe00db664d9331c2499a4d9dcf4f6312c67554a59ab2f14fbba"
+    },
+    {
+      "path": "tests/boundary_contract_tests_v0.1.yaml",
+      "size_bytes": 8394,
+      "sha256": "31524823ce580e0f3cf11d21825ab987f27e75380aa1634099961290eaf66ea8"
+    },
+    {
+      "path": "tests/boundary_validator_warning_tests.yaml",
+      "size_bytes": 3521,
+      "sha256": "c86f5536b90c9a3d362c1c502348cdff0bf2ff5641fd322c6ca45989b4d3bd06"
+    },
+    {
+      "path": "tests/cross_axis_interest_energy_tests.yaml",
+      "size_bytes": 5682,
+      "sha256": "cf14ca12b6231f320ef5864cf47151e64d49762e80fbb6927f2ed968324e16f2"
+    },
+    {
+      "path": "tests/optical_reflection_personality_tests.yaml",
+      "size_bytes": 4593,
+      "sha256": "443d31db99ec32bd54305d2bfd78f71d12c51eff9564d8329c4f11efc36860b2"
+    },
+    {
+      "path": "tests/reports/2026-12-03_natural_conversation_probe_review.md",
+      "size_bytes": 5311,
+      "sha256": "05c5eb33acdebc8e6667e2ed6eaab7ee6da2d0aac42d1ae00126d5957327b383"
+    },
+    {
+      "path": "tests/supplemental_judgement_consistency_tests.yaml",
+      "size_bytes": 5947,
+      "sha256": "6ce3f00b7f03a5a90d488d0b165de1976888fc0e418e79879b9835d69ac57d38"
+    },
+    {
+      "path": "tests/supplemental_scope_identity_tests.yaml",
+      "size_bytes": 3202,
+      "sha256": "dc540beffb3f62168b50b41e190c43542275dffc73044086962119e4f11d90a1"
+    },
+    {
+      "path": "tests/test_conversations.yaml",
+      "size_bytes": 14646,
+      "sha256": "b9d649fc56588655591f30a7d1aa511a34a6f0e9b8c213144c6e76cec93a4913"
+    },
+    {
+      "path": "tools/validate_package.py",
+      "size_bytes": 26800,
+      "sha256": "bd8c7e20810e50f19bd5833310650fcfbc85dd59501b576287d816b1d06a7a54"
+    }
+  ],
+  "review_notes": "Review-integration revision dated 2026-12-14: Active Map added; D-2 responsibility/component_contract relationship clarified for the active Rollindex; minimal Live Host pilot cases prepared; source Grok review preserved under references. Package remains conceptual and Live Host tests have not been executed."
+}

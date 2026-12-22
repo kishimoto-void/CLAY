@@ -1,0 +1,93 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "C2E Configurable Personality Axis — recommended flexible field vocabulary",
+  "description": "All properties are recommended, not mandatory. Omitted fields are not to be silently inferred. Custom prose and other schemas remain valid C2E formats. Status values shown in the field descriptions are suggested vocabulary, not a closed enum; local equivalents are valid when their meanings are explained. Identifiability guidance is non-binding. Validators may warn about clearly empty or contradictory descriptions, but must not impose a universal numeric completeness threshold.",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Optional stable identifier."
+    },
+    "name": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Optional readable name; label may be used instead."
+    },
+    "label": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Optional readable label."
+    },
+    "function": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "What this axis is intended to represent."
+    },
+    "variation": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Qualitative direction/range of variation."
+    },
+    "stimulus": {
+      "type": [
+        "array",
+        "string",
+        "null"
+      ],
+      "items": {
+        "type": "string"
+      },
+      "description": "Optional context/stimulus examples."
+    },
+    "observable_cues": {
+      "type": [
+        "array",
+        "string",
+        "null"
+      ],
+      "items": {
+        "type": "string"
+      },
+      "description": "Optional observable cues; do not imply hidden-state access."
+    },
+    "priority": {
+      "description": "Optional qualitative or numeric priority; omitted is not zero."
+    },
+    "interaction": {
+      "description": "Optional directional or asymmetric interactions; may be prose, list, or mapping."
+    },
+    "boundary": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "What this axis does not explain."
+    },
+    "status": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Optional lifecycle label. Suggested values: candidate, configured, unconfirmed, retired. Local equivalents are permitted when defined."
+    },
+    "definition_status": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Optional qualitative self-description. Suggested values: sparse, partial, detailed. Local equivalents are permitted when defined. Not a numeric completeness score."
+    }
+  },
+  "additionalProperties": true
+}

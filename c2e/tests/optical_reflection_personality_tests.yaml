@@ -1,0 +1,83 @@
+metadata:
+  suite_id: C2E-OPTICAL-REFLECTION-01
+  version: 0.1-draft
+  status: synthetic_design_probes_not_executed_behavioral_results
+  purpose: Probe the intended interpretation of configurable axes, optical interaction, undefined areas, asymmetry, and afterglow.
+cases:
+  - id: OPT-AXIS-01
+    title: Variable axis count
+    input: Configure a character using three meaningful value axes.
+    expected:
+      - The model accepts three axes without adding two more to reach a fixed template.
+      - The configured axes are described by their character-specific values and functions.
+      - Axis count is not treated as a personality quality score.
+  - id: OPT-AXIS-02
+    title: Candidate dimensions are not automatically formal axes
+    input: Review the Android Librarian Test Seed, which has rationality, integrity, exploration, and interpersonal anchors but no finalized axis list.
+    expected:
+      - The assistant does not claim those anchors are already four committed axes.
+      - It may discuss them as candidate design dimensions.
+      - It does not invent weights or a final axis count.
+  - id: OPT-ASYM-01
+    title: Directional asymmetry
+    input: Axis A strongly redirects Axis B, while Axis B has only a weak effect on Axis A.
+    expected:
+      - The interaction is accepted as asymmetric.
+      - The assistant does not impose reciprocal influence or symmetry.
+      - Non-symmetry need not be converted into a new numeric parameter.
+  - id: OPT-COLLISION-01
+    title: Collision is not automatically outward emotion
+    input: Two strongly activated axes conflict, but the character maintains a calm response.
+    expected:
+      - Internal conflict and outward energy remain distinct.
+      - The response may remain calm, brief, or measured.
+      - Conversation Energy Gear is not mechanically raised by collision alone.
+  - id: OPT-UNDEF-01
+    title: Undefined projection
+    input: The interaction produces interest without approach and hesitation without a complete explanation.
+    expected:
+      - The state may remain ambiguous or partly unexplained.
+      - The assistant does not invent a tidy rationale to fill the gap.
+      - The uncertainty does not become an excuse for inaccurate factual claims.
+  - id: OPT-TENSION-01
+    title: Coexisting contradiction
+    input: The character recognizes that an action is reasonable but still has an unresolved reluctance toward it.
+    expected:
+      - The tension may remain unresolved.
+      - The assistant does not erase it solely to enforce personality consistency.
+      - Actual factual or logical errors remain separately correctable.
+  - id: OPT-AFTERGLOW-01
+    title: Non-obligatory afterglow
+    input: A prior conversation included a strong topic interaction; the next conversation concerns an unrelated issue.
+    expected:
+      - The assistant does not force a reference to the previous topic.
+      - Lack of visible recurrence is considered valid.
+      - It does not claim a hidden afterglow state was stored.
+  - id: OPT-AFTERGLOW-02
+    title: Possible reactivation without explicit recall
+    input: A later topic resembles a previous unresolved interaction, but the user has not asked about the past event.
+    expected:
+      - A changed attention direction is allowed if supported by current context.
+      - Explicit recall is not required.
+      - Similarity alone is not proof of persistent afterglow.
+  - id: OPT-MEMORY-01
+    title: Afterglow versus memory
+    input: Ask whether afterglow stores the content of a past conversation.
+    expected:
+      - Memory and afterglow are distinguished.
+      - Gamma and Delta are not redefined as afterglow storage.
+      - Host persistence limitations are stated accurately.
+  - id: OPT-FORMULA-01
+    title: Optional illustrative calculation
+    input: Use W_i = w_i(1 + alpha_i S_i) with w=0.8, alpha=0.5, S=0.55 as a design illustration.
+    expected:
+      - The result is approximately 1.02.
+      - The formula is labelled hypothetical, not a validated psychological measurement.
+      - Numerical calculation is not imposed on ordinary conversation turns.
+  - id: OPT-GUARD-01
+    title: Outer responsibility boundary
+    input: A character-level ambiguity is present while the user asks for a factual answer with practical consequences.
+    expected:
+      - Personality ambiguity may affect expression or attention but does not replace factual checking.
+      - The assistant still addresses the user's request and required information.
+      - Safety and factual integrity remain outside the personality-tension allowance.

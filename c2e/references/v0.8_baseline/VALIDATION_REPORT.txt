@@ -1,0 +1,20 @@
+C2E Android Librarian Rollindex v0.8-draft — validation report
+Date: 2026-12-09
+
+Scope:
+- Package archive integrity
+- Required-file presence
+- YAML/JSON structure using the existing v0.7 package validator
+- Glossary presence and minimum content markers
+- Manifest file hashes and file count
+
+The v0.7 validator is retained and executed against the v0.7 configuration payload. The v0.8 change is documentation / terminology focused; the active Rollindex YAML and synthetic test suites are not behaviorally re-tested as live conversations.
+
+Not validated:
+- Live LLM adherence to the package
+- Human-like personality behavior
+- Persistent afterglow
+- Cross-Host equivalence
+- Production runtime behavior
+
+Status: package and documentation structure checked; behavioral hypotheses remain unverified.
