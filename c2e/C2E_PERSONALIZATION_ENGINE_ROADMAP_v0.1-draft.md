@@ -3,6 +3,7 @@
 
 **Status:** Proposed roadmap for an optional future capability. No implementation or behavioral validation is claimed.  
 **Design source:** `docs/C2E_PERSONALIZATION_ENGINE_DESIGN_v0.1-draft.md`  
+**Skeleton reference (non-normative):** `C2E_PERSONALIZATION_ENGINE_THREE_THEORY_SKELETON_v0.2-draft_MUSE_2026-12-26.md` — failure-first ordering proposed in Debate 03; not an adopted specification.  
 **Scope:** Mathematical clarification, interface design, prototype, Host integration, and adoption decision.
 
 ---
@@ -54,7 +55,7 @@
 
 ## Phase 2 — Isolated theory prototypes
 
-**Goal:** Verify each calculation independently before combining them.
+**Goal:** Verify each calculation independently before combining them. Begin only for a failure that remains after a Host-only baseline and a qualitative evidence ledger have been compared; adopting no theory is a valid outcome.
 
 **Work**
 - Implement a small Bayesian updater for a limited set of explicitly defined hypothesis types.
