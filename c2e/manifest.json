@@ -5,7 +5,7 @@
   "status": "incremental_working_revision_not_behaviorally_validated",
   "created_date": "2026-12-11",
   "supersedes": "0.8-draft",
-  "file_count_excluding_manifest": 85,
+  "file_count_excluding_manifest": 86,
   "active_entrypoints": [
     "C2E_ACTIVE_MAP_2026-12-14.md",
     "README_CHATGPT_START_HERE.md",
@@ -450,6 +450,11 @@
       "path": "docs/C2E_PERSONALIZATION_ENGINE_DESIGN_v0.1-draft.md",
       "size_bytes": 18814,
       "sha256": "270a7e0c43b07d6a0544fa98bf868ace0d4e2e17d4968fd0df7e7854d3d9f95f"
+    },
+    {
+      "path": "C2E_PERSONALIZATION_ENGINE_THREE_THEORY_SKELETON_MUSE_2026-12-25.md",
+      "size_bytes": 8649,
+      "sha256": "1a89e294a4687e693bbb82da0b62226762cbdd2c36d090c6c8682b0f66fb4b13"
     }
   ],
   "review_notes": "Review-integration revision dated 2026-12-14: Active Map added; D-2 responsibility/component_contract relationship clarified for the active Rollindex; minimal Live Host pilot cases prepared; source Grok review preserved under references. Package remains conceptual and Live Host tests have not been executed."
