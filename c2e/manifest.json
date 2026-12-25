@@ -5,7 +5,7 @@
   "status": "incremental_working_revision_not_behaviorally_validated",
   "created_date": "2026-12-11",
   "supersedes": "0.8-draft",
-  "file_count_excluding_manifest": 83,
+  "file_count_excluding_manifest": 85,
   "active_entrypoints": [
     "C2E_ACTIVE_MAP_2026-12-14.md",
     "README_CHATGPT_START_HERE.md",
@@ -440,6 +440,16 @@
       "path": "tools/validate_package.py",
       "size_bytes": 26800,
       "sha256": "bd8c7e20810e50f19bd5833310650fcfbc85dd59501b576287d816b1d06a7a54"
+    },
+    {
+      "path": "C2E_PERSONALIZATION_ENGINE_ROADMAP_v0.1-draft.md",
+      "size_bytes": 8648,
+      "sha256": "ed36a2cc28ab962743869ccbbf4cffb47ee2448d7d5d8d8f9dd1808318dd911e"
+    },
+    {
+      "path": "docs/C2E_PERSONALIZATION_ENGINE_DESIGN_v0.1-draft.md",
+      "size_bytes": 18814,
+      "sha256": "270a7e0c43b07d6a0544fa98bf868ace0d4e2e17d4968fd0df7e7854d3d9f95f"
     }
   ],
   "review_notes": "Review-integration revision dated 2026-12-14: Active Map added; D-2 responsibility/component_contract relationship clarified for the active Rollindex; minimal Live Host pilot cases prepared; source Grok review preserved under references. Package remains conceptual and Live Host tests have not been executed."
