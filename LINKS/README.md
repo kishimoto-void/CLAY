@@ -24,6 +24,8 @@ LINKS は、複数の仮説、根拠、推論、未確認事項のつながり�
 - **不確実性の明示:** 判断の確かさや情報不足を隠さず、必要以上の断定を避ける。
 - **更新可能性:** 新しい情報が加わったとき、関連する仮説や推論を見直せる構造を目指す。
 - **人間の判断を尊重:** システムは分析と判断材料の整理を支援し、最終的な判断と責任を人間に残す。
+- **段階的な複雑化:** 失敗事例とHost単体の基準線を確認し、定性的な証拠台帳から始め、必要性が確認された機能だけを追加する。
+- **汎用Coreと特化機能の分離:** 分野固有の検証手順はCoreへ固定せず、必要に応じて特化モジュールとして検討する。
 
 ## 3. Relationship with CLAY
 
@@ -31,7 +33,15 @@ LINKS は、複数の仮説、根拠、推論、未確認事項のつながり�
 
 現時点では、CLAY 本体や C2E との具体的な統合方式、依存関係、責務分担は確定していません。必要性と境界を検討したうえで定義します。
 
-## 4. Open Questions
+## 4. Design Drafts
+
+以下はすべて非規範的なDraftです。仕様確定・実装採用・動作検証結果ではありません。
+
+- `LINKS_ARCHITECTURE_SKELETON_v0.1-draft_2026-12-28.md` — 汎用探索、仮説・証拠管理、基本検証、特化モジュールの責務分担に関する初期骨格。
+- `LINKS_DEVELOPMENT_ROADMAP_v0.1-draft_2026-12-28.md` — Host単体基準線から始め、定性的台帳、基本ループ、特化モジュール、必要時の理論評価へ進む段階案。
+- `tasks/OPEN_LOOP_CLOSED_LOOP_ARCHITECTURE_DEBATE_2026-12-28.md` — Open-loop / Closed-loopの役割分担と多角的検証に関する将来ディベート課題。
+
+## 5. Open Questions
 
 今後、次の項目を順に検討します。
 
@@ -40,30 +50,35 @@ LINKS は、複数の仮説、根拠、推論、未確認事項のつながり�
 - 不確実性を扱う理論・手法の選定
 - 情報の出典、時点、信頼性を記録する方法
 - 分析過程の追跡・再検証方法
+- Open-loop / Closed-loopの責務・呼び出し条件
+- 特化モジュールの登録・呼び出し方式
 - CLAY / C2E との責務境界と連携方法
 - 実装言語、API、テスト方針
 
-## 5. Development Status
+## 6. Development Status
 
 | Area | Status |
 |---|---|
 | Project name | Provisional: LINKS |
 | Concept | Initial exploration |
 | Requirements | Not finalized |
-| Architecture | Not defined |
-| Data model | Not defined |
+| Architecture | Initial non-normative skeleton draft |
+| Data model | Not finalized; minimal qualitative ledger under discussion |
 | Algorithms | Not selected |
 | Implementation | Not started |
 
-## 6. Documentation Policy
+## 7. Documentation Policy
 
 設計や仕様を追加するときは、次の点を意識します。
 
 1. 決定事項と検討中の案を明確に分ける。
 2. 採用理由だけでなく、前提・制約・未解決の課題も記録する。
 3. 理論やアルゴリズムを候補として挙げる場合、採用済みであるかのように扱わない。
-4. 変更時には、何を変更したか、なぜ変更したかを追跡できるようにする。
+4. Muse等の既存原文は無言で上書きしない。必要な改良は別バージョンのDraftまたは追記として残す。
+5. 変更時には、何を変更したか、なぜ変更したかを追跡できるようにする。
+6. テスト未実施・未検証・未採択を明確に区別する。
+7. 実装は、失敗事例と比較可能な基準線が得られた後、小さく段階的に進める。
 
 ---
 
-LINKS は現在、構想の整理を開始した段階です。ここに記載した内容は初期方針であり、今後の検討・検証を通じて改訂されます。
+LINKS は現在、構想の整理と初期設計骨格の作成段階です。ここに記載した内容は初期方針であり、今後の議論・比較・検証を通じて改訂されます。
