@@ -5,7 +5,7 @@
   "status": "incremental_working_revision_not_behaviorally_validated",
   "created_date": "2026-12-11",
   "supersedes": "0.8-draft",
-  "file_count_excluding_manifest": 92,
+  "file_count_excluding_manifest": 93,
   "active_entrypoints": [
     "README.md",
     "C2E_ACTIVE_MAP_2026-12-14.md",
@@ -486,6 +486,11 @@
       "path": "tests/reports/2026-12-28_C2E_v0.9-draft_REPOSITORY_AUDIT.md",
       "size_bytes": 27355,
       "sha256": "a049aed7d3638397cbb9a7462d37d1922439e4f0a66845c84669d6f110d4c004"
+    },
+    {
+      "path": "tests/reports/2026-12-29_C2E_A1-A9_REMEDIATION_PROMPT_REVIEWED.md",
+      "size_bytes": 18356,
+      "sha256": "9619a0b1910bfb9ce837ffa3c6147952a81b4b977c43d40b7d817219e116fe72"
     }
   ],
   "review_notes": "Review-integration revision dated 2026-12-14: Active Map added; D-2 responsibility/component_contract relationship clarified for the active Rollindex; minimal Live Host pilot cases prepared; source Grok review preserved under references. Package remains conceptual and Live Host tests have not been executed."
