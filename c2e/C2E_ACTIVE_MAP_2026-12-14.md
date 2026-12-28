@@ -12,7 +12,7 @@
 | Working baseline | `C2E_v0.9_Strict_QA_Review_Integrated/` |
 | Package version | `0.9-draft` (unchanged) |
 | Design maturity | Conceptual design draft |
-| Structural validation | PASS in the 2026-12-15 incremental working copy; see `REVIEW_INTEGRATION_VALIDATION_2026-12-15.txt` |
+| Structural validation | PASS in the 2026-12-15 incremental working copy; not rerun after the 2026-12-28 documentation-only boundary refinement |
 | Live Host behavior | Not yet executed for the 2026-12-15 incremental revision; pilot cases are prepared |
 | Independent retest of this incremental revision | Not yet performed; Muse reviewed the 2026-12-14 predecessor |
 
@@ -21,7 +21,7 @@
 | Priority | File | Authority / role | Status |
 |---:|---|---|---|
 | 1 | `docs/C2E_DESIGN_PHILOSOPHY_v0.9-draft.md` | Overall design principles and non-goals | Active |
-| 2 | `docs/C2E_BOUNDARY_SPECIFICATION_v0.1-draft.md` | Generic meaning of responsibility, authority, influence, ownership, handoff, and boundaries | Active; D-2 clarified |
+| 2 | `docs/C2E_BOUNDARY_SPECIFICATION_v0.1-draft.md` | Generic meaning of responsibility, authority, influence, ownership, handoff, and boundaries | Active; D-2 clarified; §§14–15 add thin optional-analysis boundaries and interpretation safeguards |
 | 3 | `docs/C2E_GLOSSARY_AND_TERMINOLOGY_v0.2-draft.md` | Shared terminology | Active |
 | 4 | `docs/CHATGPT_LOADING_AND_BOUNDARY_CONTRACT_v0.8-draft.md` | Host loading guidance and practical outer boundaries | Active |
 | 5 | `docs/CROSS_AXIS_PERSONALITY_MODEL_v0.3-draft.md` | Configurable axis concepts and interaction | Active |
@@ -58,6 +58,7 @@
 
 - `C2E_IMPROVEMENT_DECISIONS_2026-12-15.md` records the status and rationale of Grok/Muse review suggestions.
 - `docs/C2E_HOST_EXECUTION_BRIEF_v0.1-draft.md` is a compact derived reference for routine Android Librarian Host use; it is not canonical.
+- `../docs/C2E_LINKS_BOUNDARY_EVOLUTION_2026-12-28.md` records the Codex/Muse review trail and staged adoption decisions; it is review provenance, not a replacement for canonical C2E sources.
 
 ## 7. Historical and supporting material
 
@@ -85,3 +86,16 @@ The package version and individual document/data versions are separate. The pack
 ## 10. Maintenance rule
 
 Update this map when the active source, decision status, or test status changes. Do not use this index to silently settle unresolved design questions or to promote a proposal into a decision.
+
+
+### 2026-12-28 boundary refinement note
+
+The Boundary Specification now contains:
+- Section 14: thin principles for optional analysis support, added in the
+  Muse-reviewed PR #33.
+- Section 15: safeguards against inferring separate deployment components,
+  mechanically exhaustive analysis output, or fixed verification-loop rules.
+
+These additions are conceptual documentation only. The package version
+remains `0.9-draft`; the 2026-12-28 documentation refinement has not been
+revalidated by the package validator or a Live Host test.
