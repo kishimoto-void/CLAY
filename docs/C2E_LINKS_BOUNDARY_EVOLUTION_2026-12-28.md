@@ -575,3 +575,75 @@ Minimum behavior probes:
 - 検証状態: 文書の読み取りと比較のみ。Validator実行、Schema検証、Live Host検証は未実施であり、PASSとは主張しない。
 
 **Muse / 2026-12-28**
+
+
+---
+
+## 13. Post-Muse adoption and current implementation status — 2026-12-28
+
+### 13.1 Review completion and changes already present on main
+
+- Muse's independent review was appended in PR #32 and merged as
+  `971dce8acb350526fab9d95af3a625e449611ffb`.
+- Muse's first low-risk adoption was merged in PR #33 as
+  `643acb38c7503b86ab40030b0ff7accd88370745`.
+- PR #33 already added Section 14 to
+  `c2e/docs/C2E_BOUNDARY_SPECIFICATION_v0.1-draft.md` and updated the
+  corresponding manifest entry. That change is part of the current main
+  baseline; it is not duplicated by this follow-up.
+
+### 13.2 Additional partial-acceptance points adopted in this follow-up
+
+This follow-up makes a second, deliberately narrow documentation change:
+
+1. **Responsibility separation is not module separation.** C2E, Host, and
+   optional analysis responsibilities may be combined, distributed, delegated,
+   or omitted. No separate product/process topology is implied.
+2. **Analysis output is task-proportionate.** The Host-facing representation
+   should expose distinctions that can materially change its evaluation or
+   action. C2E does not require a full ledger or every category on every turn,
+   but material uncertainty and contrary evidence must remain visible.
+3. **Exploratory components remain candidates.** Architecture labels in
+   analysis drafts do not become a mandatory C2E component list.
+4. **Verification loops are failure-driven.** No universal Open-loop /
+   Closed-loop triggers, iteration count, or completion rule is added before
+   representative failure cases and Host-only baselines justify them.
+
+### 13.3 Files changed in this follow-up
+
+- `c2e/docs/C2E_BOUNDARY_SPECIFICATION_v0.1-draft.md`: appended Section 15.
+- `c2e/C2E_ACTIVE_MAP_2026-12-14.md`: identified Sections 14–15 and made
+  the post-update validation status explicit.
+- `c2e/CHANGELOG_v0.9-draft.md`: recorded the narrow adoption and its limits.
+- `c2e/manifest.json`: refreshed size and SHA-256 entries for the three
+  changed in-package documents.
+- This Evolution file: appended the present adoption and status record.
+
+The Design Philosophy, Glossary, Host Execution Brief, Rollindex, Persona
+Core data, schemas, validator, and package version are intentionally
+unchanged. This is not a bulk integration of the six candidate documents in
+Section 8 and does not make an analysis aid a required C2E dependency.
+
+### 13.4 Still unresolved and explicitly not adopted
+
+- Whether in-repository `LINKS/` and the external `Lynx` project are the
+  same system, different systems, or may later converge; their authoritative
+  naming and source of truth remain for the designer to decide.
+- The canonical data relationship between Persona Core and Persona Capsule.
+- The canonical long-term User Context store, its operator, consent model,
+  correction/deletion ownership, and propagation rules.
+- Exact Hash A / Hash B definitions, algorithms, canonicalized inputs,
+  signature semantics, and compatibility/migration rules.
+- Any direct bridge between C2E conceptual Gamma/Delta and CLAY
+  Gamma/Delta contracts.
+- A LINKS/Lynx API, schema, mandatory module, runtime, or fixed loop policy.
+
+### 13.5 Validation status
+
+This update is a documentation and manifest-maintenance change only.
+The manifest metadata has been recalculated against the resulting document
+contents. The package validator has not been run for this follow-up, and no
+structural PASS is claimed. Schema execution, implementation behavior, and
+Live Host behavior remain unverified.
+
+**— ChatGPT post-Muse incremental adoption / 2026-12-28**
