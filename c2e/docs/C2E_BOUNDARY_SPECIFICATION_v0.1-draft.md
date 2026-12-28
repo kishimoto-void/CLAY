@@ -302,3 +302,76 @@ analysis module, a fixed layer, an API, a schema, or a persistence model.
   claimed by this section.
 
 **Muse / 2026-12-28**
+
+
+## 15. Interpretation safeguards for optional analysis responsibilities
+
+This section clarifies how Section 14 should be interpreted. It does not define
+or identify a particular analysis subsystem, product, API, schema, internal
+data model, runtime, or persistence mechanism.
+
+### 15.1 Responsibility separation does not establish deployment topology
+
+Distinguishing an analysis responsibility from C2E's persona-design
+responsibilities and the Host's execution responsibilities establishes a
+conceptual boundary only. It does not prove that they must be separate
+products, processes, services, packages, or software modules.
+
+An implementation may combine them, distribute them, delegate them, expose
+them through a shared Host workflow, or omit optional analysis entirely.
+"Separable responsibilities that may interoperate" must not be read as a
+requirement for independently deployed or orthogonal components.
+
+### 15.2 Analysis output should be proportionate to the decision
+
+An optional analysis aid is not required to expose a complete evidence ledger
+or every possible category on every turn. The information surfaced to the Host
+should be proportionate to the task and should emphasize distinctions that
+could materially change the current answer, confidence, scope, safety
+assessment, or next action.
+
+For example, provenance, a material counterexample, an unresolved assumption,
+or a significant alternative should be surfaced when it could change the
+Host's evaluation. A category that does not affect the current decision need
+not be expanded into a separate output field merely to fill a template.
+
+This does not permit material uncertainty or relevant contrary evidence to be
+hidden. It means that the Host-facing representation should be sufficient for
+the task rather than mechanically exhaustive. C2E does not prescribe the
+analysis aid's internal representation or a universal output schema.
+
+### 15.3 Candidate architecture remains non-normative
+
+Names such as orchestrator, graph, ledger, perspective module, or analysis
+loop may be useful as temporary design labels. Their appearance in an
+exploratory document does not make them mandatory C2E components or a
+canonical component list.
+
+Promote a proposed component or interface only when a concrete need or
+observed failure justifies it. Until then, preserve the proposal as a candidate
+placement, not an architectural requirement.
+
+### 15.4 Add verification loops in response to observed failure
+
+C2E does not prescribe universal Open-loop / Closed-loop invocation triggers,
+iteration counts, or completion criteria for optional analysis. Begin with
+representative failure cases and a Host-only baseline; add a loop or stricter
+check only when it addresses an identifiable failure or improves an agreed
+measure without creating disproportionate overhead.
+
+Choosing not to run an additional analysis or verification loop, and choosing
+not to ask a clarifying question when none is needed, may be valid outcomes.
+The absence of extra processing is not itself a failure.
+
+### Evolution — 2026-12-28
+
+- Added: interpretation safeguards for deployment topology, proportionate
+  Host-facing analysis output, non-normative architecture candidates, and
+  failure-driven verification loops.
+- Basis: Muse's partial acceptance notes in
+  `docs/C2E_LINKS_BOUNDARY_EVOLUTION_2026-12-28.md` §12.2, narrowed to
+  C2E-level boundary guidance.
+- Not changed: C2E package version, module inventory, schemas, Rollindex,
+  Persona Core data, runtime behavior, or external project naming.
+- Validation status: documentation-only refinement. No validator or Live
+  Host PASS is claimed here.
