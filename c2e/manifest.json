@@ -5,7 +5,7 @@
   "status": "incremental_working_revision_not_behaviorally_validated",
   "created_date": "2026-12-11",
   "supersedes": "0.8-draft",
-  "file_count_excluding_manifest": 91,
+  "file_count_excluding_manifest": 92,
   "active_entrypoints": [
     "README.md",
     "C2E_ACTIVE_MAP_2026-12-14.md",
@@ -481,6 +481,11 @@
       "path": "personas/yae/assets/YAE_Visual_Alternate_Lightweight_Interface.webp",
       "size_bytes": 7482,
       "sha256": "10972540f151a5a0141c2f002f93a2e9dfd7894c8c7e177252c2b56a71b7151b"
+    },
+    {
+      "path": "tests/reports/2026-12-28_C2E_v0.9-draft_REPOSITORY_AUDIT.md",
+      "size_bytes": 27355,
+      "sha256": "a049aed7d3638397cbb9a7462d37d1922439e4f0a66845c84669d6f110d4c004"
     }
   ],
   "review_notes": "Review-integration revision dated 2026-12-14: Active Map added; D-2 responsibility/component_contract relationship clarified for the active Rollindex; minimal Live Host pilot cases prepared; source Grok review preserved under references. Package remains conceptual and Live Host tests have not been executed."
