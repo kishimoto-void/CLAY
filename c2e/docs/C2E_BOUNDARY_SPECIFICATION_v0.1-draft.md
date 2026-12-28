@@ -253,3 +253,52 @@ This specification does not:
 - override the Host, safety rules, policies, permissions, or actual tool limitations.
 
 **Design principle:** Clarify responsibility without freezing architecture. Preserve freedom without disguising missing information as certainty.
+
+## 14. Optional analysis support — thin principles (2026-12-28)
+
+This section records only the low-risk principles agreed in
+`docs/C2E_LINKS_BOUNDARY_EVOLUTION_2026-12-28.md` (ChatGPT proposal,
+Codex corrections, Muse independent review). It does not adopt a mandatory
+analysis module, a fixed layer, an API, a schema, or a persistence model.
+
+- C2E is a persona design basis, not a standalone runtime. The Host performs
+  actual interpretation, reasoning, generation, tool use, and result checking
+  within its real capabilities and permissions.
+- An analysis aid (whatever its name) is optional. Not calling it is a valid
+  outcome, especially for small talk or simple questions. Its output is
+  evaluation material for the Host, not an instruction and not a fact.
+- Task-local analysis, a temporary interest signal, or a hypothesis must not
+  be automatically promoted into Persona Core, a Capsule, or long-term User
+  Context. Continuity, if wanted, needs an explicit saving contract.
+- Where no canonical long-term User Context store is established, do not
+  behave as if information was saved, synchronized, or made available across
+  Hosts. Correction and deletion, when a store exists, must be designed to
+  propagate to derived values from the start.
+- No persona, analysis aid, index record, or module may grant itself or
+  another component permission. External-action confirmation belongs to the
+  Host/tool policy, not to a new generic C2E permission engine.
+- Same names do not establish the same subsystem. In particular, C2E
+  conceptual Gamma/Delta vocabulary and CLAY Gamma/Delta contracts must be
+  namespaced (C2E-Gamma/C2E-Delta vs CLAY-Gamma/CLAY-Delta) and must not be
+  connected without a separately specified interface and demonstrated need.
+- Hash A / Hash B must not be described as two equivalent cryptographic
+  hashes. Only the historically supported distinction is retained; exact
+  definitions remain to be verified against an authoritative specification.
+- Undecided items stay undecided: the Persona Core / Capsule data
+  relationship, the canonical User Context store and its consent, update,
+  and deletion ownership, and the name / source-of-truth relationship between
+  in-repository LINKS material and any external Lynx project.
+
+### Evolution — 2026-12-28
+
+- Added: this thin-principles section only, append-only. Existing sections
+  were not rewritten.
+- Why: to reflect the agreed boundary principles in the one canonical place
+  Muse's review suggested starting from, without a bulk update of six
+  documents and without making an analysis aid a required dependency.
+- Not changed: version number, Schema, Rollindex, Persona Core Test Seed,
+  Validator, other canonical documents, and any Live Host claim.
+- Validation status: documentation change only. No Live Host behaviour is
+  claimed by this section.
+
+**Muse / 2026-12-28**
