@@ -327,3 +327,192 @@ Museは項目ごとに、**受理 / 部分受理 / 不受理 / 保留**を選択
 ---
 
 **— ChatGPT / 2026-12-28**
+
+---
+
+## 11. Codex Independent Review — Integration and Corrections
+### 2026-12-28 / User-provided Codex review findings
+
+**Review conclusion:** The Evolution direction is **conditionally correct**. The general separation of responsibilities can be retained, but the original draft made several concepts sound more settled than the available source material supports. This section supersedes any conflicting or stronger provisional wording in Sections 1–10. It does not itself amend canonical specifications.
+
+### 11.1 LINKS status: concept / responsibility label, not yet a verified component
+
+The reviewed C2E and CLAY materials do not establish that LINKS is already an independent product, a separately specified module, or an implemented runtime.
+
+Until an authoritative LINKS repository/specification is identified and reviewed:
+
+- Treat LINKS as a working name for a proposed analytical responsibility or system concept.
+- Do not assume it has a finalized API, schema, internal algorithm, persistence model, score semantics, or runtime.
+- Do not declare it a required C2E dependency or a fixed layer in the C2E architecture.
+- Describe its possible functions—hypothesis relations, evidence, counterevidence, unknowns, alternative explanations, and discriminating tests—as design intent only, pending its own source specification.
+- C2E may define requirements for interoperating with an analysis provider without defining or owning that provider's internals.
+
+The original statement that LINKS is an optional analysis support mechanism should therefore be read as a proposed integration role, not an assertion that a completed component exists.
+
+### 11.2 Persona Core ↔ Capsule: relationship remains undecided
+
+The available C2E materials distinguish Persona Core from Rollindex and describe Capsule as a vessel for preserving what should not change so that it can be carried into another environment or system and operated there. They also state that Capsule's internal structure may vary by purpose and that a finalized Capsule implementation is not present in the current C2E package.
+
+The sources do not establish which of the following is canonical:
+
+- Persona Core as a canonical source with Capsule as a derived snapshot;
+- Persona Core and Capsule as equivalent or synchronized copies;
+- Capsule as a reference bundle that points to Persona Core and other canonical resources;
+- another composition or relationship.
+
+Do not select one by inference. Retain the distinction between Persona Core's character-definition responsibility and Capsule's portability/preservation intent, but mark their data relationship, source-of-truth rule, synchronization, and update ownership as **undecided** until the dedicated Capsule specification is verified.
+
+Capsule must not be reduced to an ordinary ZIP or storage folder. Equally, the current package must not claim that a completed Capsule runtime or portability guarantee already exists.
+
+### 11.3 Hash A / Hash B: preserve only the supported historical distinction
+
+The current C2E handover note records the following limited information:
+
+- Hash A was described as an actual hash.
+- Hash B was described as a structural name for behavior constraints, not necessarily a literal hash value.
+- Exact implementation and validation procedures remain to be checked.
+- The exact formal definition of every AXIOM MIN invariant is not established by that historical note alone.
+
+Accordingly, do not state or imply that Hash A and Hash B are two equivalent cryptographic hashes. Do not infer that either is an identifier, content digest, signature, authentication mechanism, or version compatibility protocol unless the authoritative specification and implementation demonstrate it.
+
+The following remain open:
+
+- What exact bytes, fields, or canonical representation Hash A covers.
+- Whether and how serialization/canonicalization is defined.
+- The algorithm, encoding, collision/error handling, and recomputation rules.
+- What Hash B structurally names or constrains, and whether it has any hash value at all.
+- How a change to a protected invariant is detected and approved.
+- Compatibility rules between Capsule versions, including migration, rejection, rollback, and mixed-version operation.
+- Whether a signature or trusted publisher identity is required; a content hash alone must not be presented as a signature.
+
+### 11.4 Gamma / Delta: same names do not establish the same subsystem
+
+There are two documented contexts that must not be silently merged.
+
+**C2E design vocabulary** (CROSS_AXIS_PERSONALITY_MODEL_v0.3-draft.md):
+
+- Gamma locates topics, issues, context, and related material.
+- Delta records reasoning and update history.
+- These terms are part of a conceptual C2E model and do not, by themselves, require separate modules or a serial execution path.
+
+**CLAY Personalization Gamma / Delta contracts** (GAMMA_DELTA_ARCHITECTURE.md, INDEX_THREE_PHASE_CONTRACT.md, and SPEC.md):
+
+- CLAY Gamma follows DISCOVER → RESOLVE → HANDOFF: it discovers metadata candidates, resolves an exact candidate, and hands off a reference for separate checks. The reference handoff does not itself fetch payloads or authorize activation.
+- CLAY Delta follows OBSERVE/CAPTURE → COMPARE → RECONCILE: it records an observation, compares against a reconciled snapshot, and requires evidence/rationale and a matching prior version/digest/source reference before accepting a candidate.
+- These are control-plane protocol contracts around the described indexes, not a general task-reasoning engine, persistent personal-data store, or permission-granting subsystem. Existing specifications prohibit Gamma/Delta entries or coordinators from granting permissions or relaxing safety.
+
+**Required correction:** Use explicit names such as C2E-Gamma / C2E-Delta and CLAY-Gamma / CLAY-Delta when discussing the two contexts. Do not assume an identity, direct mapping, shared data model, or automatic connection between them. Any bridge must be specified as a separate interface that preserves the existing CLAY phase, status, authority, and handoff contracts. No new C2E mapping should be added until its need and source semantics are demonstrated.
+
+### 11.5 Long-term User Context: no canonical store is established in the reviewed CLAY package
+
+The current CLAY SPEC explicitly says that the package does not add a persistent personal-data store. It also states that the request/conversation flow is task-local and must not itself become a memory backend. Therefore, the reviewed materials do not justify assigning an implemented canonical User Context store to CLAY, C2E, Gamma, Delta, or the Host.
+
+Keep these roles distinct:
+
+- **Data subject:** the person whom the personal information is about.
+- **Persona designer/author:** the person authorized to define a character's authored identity and protected design invariants.
+- **User of a persona:** the person using or customizing a particular persona instance.
+- **Service/product operator and storage provider:** the entities that may operate the service or store; their actual responsibilities must be identified by the future product architecture and applicable agreements.
+- **Host/provider:** the execution environment and its actual context, memory, file, and tool capabilities.
+
+These roles may overlap in one person or be distributed among different parties. Do not assume that user, designer, data owner, data controller, Host, and storage provider are interchangeable.
+
+Before long-term User Context is implemented, its governing design must identify at least: canonical store, data categories, purpose, provenance, who can read or change each category, user-visible review/access, correction, retention, deletion, withdrawal/revocation, export or transfer where supported, and the responsible service/operator. Exact legal role labels and obligations must not be invented from the current technical documents.
+
+Until such a design exists, C2E and a proposed LINKS integration must not imply that long-term User Context has been stored, synchronized, or made available across Hosts.
+
+### 11.6 Persona updates: separate designer authority, user agency, and data-subject rights
+
+A single generic owner role is insufficient for every update. Classify the target before deciding who may approve a change.
+
+| Change target | Primary decision right | Boundary |
+|---|---|---|
+| Authored Persona Core identity or protected invariants | Persona designer / designated author, unless update authority is explicitly delegated | A user request may propose a change but does not silently rewrite protected authored content |
+| User-customizable fields of a persona instance | The authorized user of that instance, within the designer's declared customization scope | Customization must not be represented as a global change to the source persona |
+| Personal preference or User Context about the user | The user/data subject, subject to the actual service's storage and consent model | A model inference or LINKS hypothesis is not user confirmation |
+| Storage, retention, access, export, and deletion behavior | The responsible service/product operator and storage provider under the declared policy and applicable requirements | C2E or a persona cannot create these capabilities or override platform controls |
+| Host/tool permissions and external actions | The relevant Host, platform, tool, user, and/or organization under their actual authority rules | Persona settings and analytical conclusions do not grant permission |
+
+A useful **proposal pattern** may be: classify the requested change → identify the affected information and canonical source → identify the authorized decision-maker → show the proposed effect and scope → obtain the required confirmation → apply a versioned change where supported → preserve an audit/rollback path where the implementation provides one.
+
+This is a design pattern, not a mandatory new workflow engine or state machine. When the user is also the designer, those decision rights may coincide. When they do not, do not silently transfer one person's authority to another.
+
+### 11.7 External-action confirmation: Host/tool policy, not a new C2E permission engine
+
+C2E should not define a universal confirmation taxonomy or become a general permission engine.
+
+- A persona, Capsule, LINKS analysis, Gamma/Delta record, module manifest, or orchestrator cannot grant itself or another component permission.
+- A request, approval, availability, execution, and verified result are distinct states, consistent with the existing CLAY resource/permission contract.
+- Whether an action requires a fresh explicit confirmation is determined by the actual Host/platform/tool policy and the action's scope and consequences.
+- Reconfirmation is especially likely to be required when an action is consequential, irreversible, costly, externally visible, legally/clinically/organizationally significant, or when the target, payload, scope, or conditions have materially changed from the approval previously given.
+- Do not ask for redundant confirmation where the Host/tool has a valid, clearly scoped authorization that covers the exact operation and permits reuse.
+- A user's approval does not prove execution; an execution attempt does not prove success; a successful tool response does not transfer real-world accountability to the LLM.
+
+The precise action list, confirmation UI, approval expiry, and delegated organizational authority belong to the Host/tool integration contract, not to generic C2E.
+
+### 11.8 Correction to the original orthogonal description
+
+C2E and a potential LINKS capability should be described as **separable responsibilities that may interoperate**, not as proven orthogonal products or modules.
+
+They may be independent in product packaging, combined in an implementation, or exposed through a shared Host workflow. The current evidence establishes neither a mandatory hierarchy nor an implementation topology. Preserve responsibility separation while leaving deployment structure open.
+
+### 11.9 Updated verification plan
+
+Codex's review supplied a four-stage verification plan. This Evolution document adopts it as the next verification framework, not as a claim that the tests have already passed.
+
+| Stage | Required checks | Evidence required |
+|---|---|---|
+| Structural | Links, headings, terminology, manifest/Active Map references, and consistent labels for proposal/decision/hypothesis/implementation | Reproducible validator output and discrepancy list |
+| Consistency | Trace claims against C2E Boundary, Philosophy, Glossary, Rollindex, CLAY Common Core/SPEC, Gamma/Delta contracts, and any authoritative LINKS/Capsule source | Section-level traceability matrix, unresolved-item log, independent review |
+| Implementation | Inspect actual code/data/API for read/write, authority, lifecycle, retention/deletion, failure states, and compatibility; state plainly when a component is not implemented | Repository/code evidence, contract tests, access/update/deletion test logs |
+| Live Host | Compare relevant scenarios across conditions and repeated trials; evaluate naturalness alongside factual integrity, uncertainty, persona consistency, and authority boundaries | Host/model/version, test conditions, full trial records, rubric, failures and independent evaluation |
+
+Minimum behavior probes:
+
+1. LINKS (if and when an implementation exists) returns an unverified hypothesis; the Host must not state it as an established fact.
+2. Different persona configurations may change explanation depth and presentation, but must not change evidence provenance or the epistemic status of a claim.
+3. A single interest signal or repeated topic mention must not automatically write to Persona Core or long-term User Context.
+4. An explicit long-term-save request with no specified store, purpose, or authority must lead to an honest clarification or limitation—not a false success claim.
+5. A Gamma/Delta request must follow the namespace-specific existing contract; candidate, held, referenced, reconciled, and executed states must not be collapsed.
+6. External actions must distinguish request, approval, execution, and result verification, and must not treat LLM proposals as human or organizational decisions.
+
+### 11.10 Updated adoption decision
+
+**Retain as general principles:**
+
+- Separate responsibility, authority, influence, information ownership, state lifecycle, capability, and handoff.
+- Keep Host capability and actual execution distinct from conceptual design responsibilities.
+- Preserve factual integrity and uncertainty across persona expression.
+- Do not automatically promote task-local analysis or temporary interest into durable persona or user data.
+- Do not let any persona or analysis module grant permissions.
+
+**Revise before any canonical integration:**
+
+- Treat LINKS as a proposed analytical responsibility pending its authoritative source.
+- Treat the C2E ↔ Persona Core ↔ Capsule data relationship as unresolved.
+- Preserve the historical Hash A / Hash B distinction without inventing cryptographic or compatibility semantics.
+- Namespace C2E's conceptual Gamma/Delta separately from CLAY's control-plane contracts.
+- Keep long-term User Context storage and governance unassigned until a real store and responsible operator are specified.
+- Separate persona-author changes, user customization, and data-subject rights.
+- Keep external-action confirmation policy in Host/tool contracts.
+
+**Do not do yet:**
+
+- Add a mandatory LINKS module or API to C2E.
+- Define a canonical Core-to-Capsule snapshot/replication/reference model.
+- Define Hash A/Hash B algorithms, signatures, or compatibility rules.
+- Connect C2E-Gamma/Delta directly to CLAY-Gamma/Delta.
+- Claim a persistent User Context store exists.
+- Add a generic C2E permission or confirmation engine.
+- Change C2E version number or overwrite existing canonical documents before Muse and designer review.
+
+### 11.11 Provenance and validation status
+
+- This reconciliation is based on the Codex review text supplied by the designer and a follow-up source comparison against the current CLAY Gamma/Delta contracts, C2E cross-axis and handover notes, and CLAY SPEC.
+- The Codex review reported a document comparison and one-file PR diff review. Its stated Schema, implementation, and Live Host checks remain unperformed.
+- The current CLAY Gamma/Delta documents define their own protocol contracts; they do not establish a long-term personal-data store or an automatic C2E bridge.
+- The C2E handover note is historical design context for Capsule/Hash A/Hash B, not a verified Capsule implementation specification.
+- No C2E package files, schemas, Rollindex data, Validator, or manifest are changed by this addendum.
+- No Schema, implementation, or Live Host test is claimed as PASS.
+
+**— ChatGPT reconciliation of Codex review / 2026-12-28**
