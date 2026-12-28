@@ -5,7 +5,7 @@
   "status": "incremental_working_revision_not_behaviorally_validated",
   "created_date": "2026-12-11",
   "supersedes": "0.8-draft",
-  "file_count_excluding_manifest": 88,
+  "file_count_excluding_manifest": 91,
   "active_entrypoints": [
     "README.md",
     "C2E_ACTIVE_MAP_2026-12-14.md",
@@ -466,6 +466,21 @@
       "path": "README.md",
       "size_bytes": 2761,
       "sha256": "482f940178722a76520594844e38f03c0d3017d4931a663a2870b8cd70f344ff"
+    },
+    {
+      "path": "personas/yae/YAE_VISUAL_DESIGN_REFERENCE_2026-12-28.md",
+      "size_bytes": 4489,
+      "sha256": "3eb900ebcd99953d2d9ad52f58b161a0af3843b56e66661e79e55906697a4f80"
+    },
+    {
+      "path": "personas/yae/assets/YAE_Visual_Standard_Hybrid_AxD.webp",
+      "size_bytes": 12278,
+      "sha256": "e7886e3a0f8d6ed5cbea0cc1170208043cc86c4545f04a65a131d65e9d6790ac"
+    },
+    {
+      "path": "personas/yae/assets/YAE_Visual_Alternate_Lightweight_Interface.webp",
+      "size_bytes": 7482,
+      "sha256": "10972540f151a5a0141c2f002f93a2e9dfd7894c8c7e177252c2b56a71b7151b"
     }
   ],
   "review_notes": "Review-integration revision dated 2026-12-14: Active Map added; D-2 responsibility/component_contract relationship clarified for the active Rollindex; minimal Live Host pilot cases prepared; source Grok review preserved under references. Package remains conceptual and Live Host tests have not been executed."
