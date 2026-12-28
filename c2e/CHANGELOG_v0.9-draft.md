@@ -80,3 +80,37 @@
 - Package version remains 0.9-draft. The compact brief has not yet been independently tested for Host naturalness or omission risk.
 - Validator PASS confirms static package checks only; it does not prove live personality behavior or cross-Host equivalence.
 - L3 risk tiers, Axis observability cues, multi-dimensional provenance notes, and controlled Live Host comparisons remain provisional design directions.
+
+
+## 2026-12-28 — Thin optional-analysis boundary refinement
+(Package version remains `0.9-draft`)
+
+### Clarified
+- Added Section 15 to the Generic Responsibility Contract to distinguish
+  conceptual responsibility separation from software/product deployment
+  topology.
+- Clarified that optional analysis output should be proportionate to the task
+  and surface decision-relevant evidence distinctions without requiring a
+  complete ledger or fixed output schema on every turn.
+- Kept exploratory architecture labels as candidates rather than mandatory
+  C2E components.
+- Kept Open-loop / Closed-loop triggers and completion criteria outside the
+  generic C2E contract until representative failures and Host-only baselines
+  justify further rules.
+
+### Not changed
+- No mandatory analysis dependency, module inventory, API, schema, data
+  model, persistence mechanism, Runtime, Rollindex, or Persona Core data.
+- No resolution of the in-repository LINKS / external Lynx naming and
+  source-of-truth question.
+- No resolution of the Persona Core / Capsule relationship or canonical
+  long-term User Context ownership.
+- No package version increase.
+
+### Validation / limitations
+- Documentation-only change; the package manifest entries were recalculated
+  for the changed in-package documents.
+- The package validator was not run for this revision. No structural PASS is
+  claimed for this update.
+- No Live Host behavior, psychological validity, or cross-Host equivalence
+  is claimed.
