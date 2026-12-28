@@ -29,8 +29,8 @@
   "files": [
     {
       "path": "C2E_ACTIVE_MAP_2026-12-14.md",
-      "size_bytes": 6399,
-      "sha256": "93e8a4d5219a942ce3d4f3c717e45a0341b59213e7e8d6fe0cb8f42931f15727"
+      "size_bytes": 7229,
+      "sha256": "8a8c6c51e54c390e8327ff7b1395a10a64d4b5443afb6a36a8785d9b0d724987"
     },
     {
       "path": "C2E_IMPROVEMENT_DECISIONS_2026-12-15.md",
@@ -64,8 +64,8 @@
     },
     {
       "path": "CHANGELOG_v0.9-draft.md",
-      "size_bytes": 5584,
-      "sha256": "0b3bb5c6af9d2e2f23728b932d5dc0069906a706933cfae9019231ecf3c1ab7e"
+      "size_bytes": 7075,
+      "sha256": "bac33c1cd25a4e4be7d42df5a82533386aa4c885cbcece4adb56afdf4681dbbd"
     },
     {
       "path": "CHATGPT_REVIEW_VALIDATION.txt",
@@ -124,8 +124,8 @@
     },
     {
       "path": "docs/C2E_BOUNDARY_SPECIFICATION_v0.1-draft.md",
-      "size_bytes": 19262,
-      "sha256": "83d40c252b15681e801af669fc9ae305fff0875b3b9ab9378207cbc585ce0421"
+      "size_bytes": 22911,
+      "sha256": "d1f370011d8302a8b1ac8fee3c7a51144563eac2506b49930946395cd72c08b8"
     },
     {
       "path": "docs/C2E_D2_DECISION_RECORD_2026-12-14.md",
