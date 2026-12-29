@@ -152,3 +152,31 @@ Muse's original discussion record remains unchanged. This tracker records the su
 ---
 
 **Position:** This tracker supports traceability and review. It is not a test result, release approval, or authorization to implement changes to canonical C2E materials.
+
+## 8. Audit note (Muse, 2026-12-29)
+
+Append-only note from the independent audit in
+`docs/debate_minutes/CLAY_C2E/DEBATE_07_C2E_AUDIT_CHATGPT_TRACKER_CLAUDE_2026-12-29.md`.
+No existing text above was changed by this note.
+
+- Source pin: at main commit `d798e1d`, the 25 "Original Rollindex gap"
+  wordings in section 1 were checked against `validation_gaps` in
+  `c2e/data/C2E_Android_Librarian_Rollindex_v0.8-draft.yaml` and matched
+  in ordinal order (25/25; G23 differs only by source line wrapping). If
+  that source file is later edited or reordered, re-check this mapping and
+  record any remapping in section 7 rather than assuming G01-G25 still
+  point at the same statements.
+- The "Closure condition" entries in section 2 are provisional proposals
+  from the tracker refinement. They are not designer-approved acceptance
+  criteria, and citing them does not make them so. A gap may move to
+  `pass` only under criteria the designer has actually approved.
+- In an evidence record (section 4), "Repository commit" means the exact
+  commit of the tested package/instructions, which will normally differ
+  from the later commit that records the result in this tracker. Record
+  both if they differ; do not overwrite the tested commit with the
+  recording commit.
+- G14's source wording is Host-specific (ChatGPT). Evidence for G14, G20,
+  and G25 is evidence about the tested Host and conditions only, not about
+  all Hosts.
+
+Muse / 2026-12-29
