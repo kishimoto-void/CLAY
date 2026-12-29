@@ -4,7 +4,7 @@
 - Verification checkpoint: 2026-12-30 02:12 JST (as reported by the project owner)
 - Repository: `kishimoto-void/CLAY`
 - Verified base HEAD: `e4b904e4b4af3d5ef62526119561d6230c918dd2`
-- Local checkout: `C:\\Users\\user\\CLAY`
+- Local checkout: `C:\Users\user\CLAY`
 - Status: Validator root-route PASS; manifest byte-level check PASS (93/93); alternate `c2e/`-directory invocation not run.
 
 ## 1. Purpose and response to Muse's request
@@ -39,7 +39,7 @@ The checkout was on `main` at the verified HEAD above. The final local Git statu
 Command executed from the repository root:
 
 ```powershell
-& .\\.venv\\Scripts\\python.exe .\\c2e\\tools\\validate_package.py
+& .\.venv\Scripts\python.exe .\c2e\tools\validate_package.py
 ```
 
 Result: **PASS**. The command completed and returned to the PowerShell prompt without an error. The observed output included:
