@@ -29,8 +29,8 @@
 
 | 実行経路 | Working directory | コマンド | 結果 |
 |---|---|---|---|
-| Repository root | `C:\\Users\\user\\CLAY` | `python .\\c2e\\tools\\validate_package.py`（実際はvenvのpythonを明示） | PASS / exit 0 |
-| `c2e/` 内 | `C:\\Users\\user\\CLAY\\c2e` | `python .\\tools\\validate_package.py`（実際は親ディレクトリのvenvを明示） | PASS / exit 0 |
+| Repository root | `C:\Users\user\CLAY` | `python .\c2e\tools\validate_package.py`（実際はvenvのpythonを明示） | PASS / exit 0 |
+| `c2e/` 内 | `C:\Users\user\CLAY\c2e` | `python .\tools\validate_package.py`（実際は親ディレクトリのvenvを明示） | PASS / exit 0 |
 
 両レポートに記録されたPASSには、YAML/JSON構文、Rollindex構造、Schema適用、合成ケース、Boundary関連fixture、manifest inventory/hash等のValidatorが担当する静的検査が含まれる。
 
