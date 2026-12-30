@@ -58,7 +58,7 @@ In a fresh Windows clone where the system has `core.autocrlf=true`, verify:
 
 ```powershell
 git check-attr text eol -- c2e/docs/CHATGPT_LOADING_AND_BOUNDARY_CONTRACT_v0.8-draft.md c2e/tests/TEST_PROTOCOL.md
- git check-attr binary text eol -- c2e/references/C2E_Android_Librarian_Rollindex_v0.7-draft_original.zip
+git check-attr binary text eol -- c2e/references/C2E_Android_Librarian_Rollindex_v0.7-draft_original.zip
 git ls-files --eol c2e/docs/CHATGPT_LOADING_AND_BOUNDARY_CONTRACT_v0.8-draft.md c2e/tests/TEST_PROTOCOL.md
 python -m pip install -r c2e/requirements-validator.txt
 python c2e/tools/validate_package.py
