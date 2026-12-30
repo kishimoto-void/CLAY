@@ -8,7 +8,7 @@
 - **Kurokawa / Muse:** IMPROVE. Independently identifies the undefined task-scope declaration, the conflation inside `not_loaded`, and the need to separate Host claims from observable evidence.
 - **Agreement:** Both reviewers reject adding a third mandatory Host runtime field.
 
-Muse's signed response is in the append-only section of [Debate 11](https://github.com/kishimoto-void/CLAY/blob/main/docs/debate_minutes/CLAY_C2E/DEBATE_11_NEXUS_RESPONSE_TO_MUSE_VALIDATOR_AUDIT_2026-12-30.md), merged via [PR #49](https://github.com/kishimoto-void/CLAY/pull/49). Nexus's independent review is recorded in [Debate 12](https://github.com/kishimoto-void/CLAY/blob/nexus/c2e-access-semantics-debate-20261230/docs/debate_minutes/CLAY_C2E/DEBATE_12_C2E_LOADING_CONTRACT_ACCESS_SEMANTICS_NEXUS_2026-12-30.md).
+Muse's signed response is in the append-only section of [Debate 11](https://github.com/kishimoto-void/CLAY/blob/main/docs/debate_minutes/CLAY_C2E/DEBATE_11_NEXUS_RESPONSE_TO_MUSE_VALIDATOR_AUDIT_2026-12-30.md), merged via [PR #49](https://github.com/kishimoto-void/CLAY/pull/49). Nexus's independent review is recorded in [Debate 12](https://github.com/kishimoto-void/CLAY/blob/nexus/c2e-loading-contract-reliability-20261230/docs/debate_minutes/CLAY_C2E/DEBATE_12_C2E_LOADING_CONTRACT_ACCESS_SEMANTICS_NEXUS_2026-12-30.md).
 
 ## Agreed minimum
 
