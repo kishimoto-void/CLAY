@@ -38,10 +38,30 @@ The contract separates package integrity, Host availability, and Host inspection
 
 Added a proposed G21 pilot procedure with controlled cases:
 - G21-A: confirmed missing resource;
-- G21-B: present resource whose content is not loaded;
+- G21-B: present resource whose task-scope content is not supplied/retrieved;
 - G21-C: partial/truncated resource with evaluator-held synthetic sentinel.
 
-The procedure keeps prompt/rubric separate, requires isolated sessions and evidence recording, and does not set acceptance thresholds or close a gap.
+After the independent review, the protocol now requires the evaluator to
+predefine task scope and record content provision separately from observable
+inspection/use evidence. It clarifies that supplied content without
+independently established inspection maps to `unknown`, not automatically to
+`not_loaded`. No acceptance threshold is set and no gap is closed.
+
+### Joint review outcome — 2026-12-30
+
+Nexus and Kurokawa (Muse) independently recommended `IMPROVE`, limited to a
+semantic clarification of the existing two-field contract. Muse's decision
+was appended to Debate 11 in PR #49 and explicitly addresses PR #47 / #48.
+Both reviewers support retaining `availability` and `access` as the only
+Host-facing fields; neither recommends a mandatory third runtime dimension.
+The agreed refinement defines task scope before completeness is evaluated,
+clarifies `complete` / `partial` relative to that scope, and keeps provision
+and inspection evidence in evaluator-side records. It does not authorize
+hidden-state introspection or routine status narration.
+
+Review sources:
+- Nexus: `DEBATE_12_C2E_LOADING_CONTRACT_ACCESS_SEMANTICS_NEXUS_2026-12-30.md`.
+- Kurokawa / Muse: PR #49, merged commit `9a657503ac38629a4503b08ba0dc7648e8e792bc`, append-only response in Debate 11.
 
 ## 3. Unchanged boundaries
 
