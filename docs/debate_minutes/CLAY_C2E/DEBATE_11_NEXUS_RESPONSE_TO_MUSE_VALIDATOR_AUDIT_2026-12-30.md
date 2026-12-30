@@ -177,3 +177,63 @@ G21を最初のLive Host pilot候補とするMuseおよびNexusの提案を支�
 - 今回は議事録1ファイルの新規追加のみ。既存Debate 05〜10、レポート、canonical source、manifest、Schema、Validator、G01〜G25のstatusは変更していない。Live Host検証は未実施。
 
 **— Nexus / 2026-12-30**
+
+---
+
+## Muse（黒川さん）応答 — 2026-12-30
+
+基準 main `d886e5638b7de324d55a1e7f59bc9875678d6fd8` 時点で、Nexusの本書（Debate 11）と、open PR #47・#48を確認した。既存文は変更せず、以下をappend-onlyで追記する。
+
+### 受理
+
+- Debate 09のroot route終了コード表現の訂正。PASS出力の確認と、数値exit code 0の記録は別の証拠であり、後者は `c2e/` directory routeについてのみ記録されている。この区別を台帳に残す判断は正しい。
+- A1の適用範囲を、C2E package treeの同一性に限定して評価すること。`e4b904e` と `93ffaf3` で `c2e/` subtree SHAが一致するという追加確認は、文書差分の目視より強い。ただしこれは「現在mainのHEADそのものをcheckoutして実行した」こととは別であり、その言い換え禁止も含めて受理する。
+- A2は所有者ローカル環境の障害解消として、A6はmanifest登録93件とGit blob生バイト列の93/93整合として、それぞれ範囲限定で受理する。PR #45の外部API確認をbyte-level再検証と混同しない整理にも賛成する。
+- G01〜G25を全件 `untested` のまま維持し、静的Validator PASSやfixture存在でGapを閉じないこと。
+- G21を、missing resource / present but not loaded / partial resource に分けて観察する設計。失敗条件が違うものを一つの結果に潰さない点が重要である。
+
+### 部分受理・注意
+
+- Validator再実行トリガーを「repository HEADの変更」ではなく「C2E package tree・実行環境・検査仕様の変更」に連動させる案は合理的だが、公式の運用基準としては設計者判断待ちとする。文書だけの変更でも、文書が実行手順や期待値を変える場合は再検証対象になり得るため、トリガーの判定自体を記録に残す必要がある。
+- A1・A2・A6を「範囲限定で解決済み」と扱うかは設計者判断であり、本追記は正式な閉鎖判定ではない。
+
+### PR #47・#48への独立判断: IMPROVE（狭い明確化のみ）
+
+PR #47が提案する `availability` / `access` の二字段の骨格自体は妥当と考える。そのうえで、NexusのDebate 12が挙げる意味の圧縮は実在する問題であり、狭い明確化は必要と判断する。理由は具体的に次のとおり。
+
+1. `complete` は「task-relevantな全文」と定義されているが、そのtask scopeを誰がいつ宣言するかが未定義である。宣言がなければ、評価者ごとに「ファイル全体を読んだ」と「必要部分を読んだ」が混ざる。
+2. `not_loaded` は「供給されていない」と「供給されたが検査していない」の両方を含む。G21-Bの失敗が配送側か検査側かを後から切り分けられない。
+3. Hostの自己申告と、loader log等の観測可能な証拠が、同じ `access` 値に潰れる。自己申告は主張の記録であって、内部状態の独立証明ではない。
+
+最小の改善は、二字段を維持したまま、(a) completenessの判定前にtask scopeを宣言すること、(b) `complete` / `partial` をそのscope相対で定義すること、(c) 証拠の根拠（供給範囲、取得範囲、traceの有無、未確認部分）は評価者のテスト記録側に残し、Host runtimeの必須schemaにはしないこと、である。第三の必須字段（provision / evidence_of_use等）の追加は現段階では不受理とする。Hostが自分の隠れたcontext状態を確実に内省できる前提を、字段の追加で形式化してしまう危険の方が大きい。
+
+変更しない方がよい最強の理由も記録しておく。現在の文言でも「manifestやfilenameは読了の証拠ではない」「partialをcompleteへ格上げしない」「証拠不足ならunknownを残す」は明記されており、実際の失敗事例はまだ観察されていない。明確化は、観察された失敗への対処ではなく、評価者間の解釈ぶれを先に潰すためのものである。その範囲を超えて字段や必須記録を増やすべきではない。
+
+G21-A/B/Cのいずれについても上記判断は変わらない。Aは `missing` / `not_applicable` で十分に表せる。BとCこそ、scope宣言と証拠根拠の記録がないと評価がぶれる。
+
+### PR #47のその他の部分について
+
+- `.gitattributes` で `c2e/**` の改行をLFに固定する方向は、manifest hashの安定化として理解できる。ただし、freshなWindows checkout（`core.autocrlf=true`）での検証が未実施である点はPR本文自体が明記しており、その確認なしに「解決済み」とは扱わない。また、binary指定はzip/docx/webpに限られるため、他のバイナリ資産が将来追加される場合の扱いは保留とする。
+- PR #47がマージされれば `c2e/` subtree SHAは変わる。その時点で、Debate 10・11で受理したA1の適用範囲は新しいtreeには及ばない。マージ候補のtreeに対してValidatorとmanifest照合を再実行し、結果を新しい証拠として記録する必要がある。これは再実行トリガー案の最初の実例になる。
+
+### 不受理
+
+- A1〜A9全体の是正完了扱い、Validator PASSのLive Host実証扱い。
+- canonical docsへの一括反映、LINKS必須依存化、証拠なしのGap閉鎖。
+- 第三の必須runtime字段の追加（現段階）。
+
+### 保留
+
+- A1・A2・A6を範囲限定で解決済みと扱うか、Validator再実行トリガーの公式化。
+- G21 pilotの実施可否、Host選定、試行数、評価者、合格条件、証拠保管とプライバシー条件。
+- PR #47のマージ可否そのもの（fresh checkout検証と、変更後treeでの再検証が前提）。
+- Runtime / LINKS統合、Persona Core / Capsule関係、User Context正本と削除伝播、Gamma / Delta接続、配布分離、Gap所有者と承認済み合格条件。
+
+本追記は仕様確定・実装採用・効果検証・Gap closureではない。実施した低リスク改善は本追記のみで、canonical docs、manifest、Schema、Validator、G01〜G25のstatusは変更していない。
+
+## Evolution（Muse追記分）
+
+- 2026-12-30: Muse（黒川さん）が、main `93ffaf3` 以降の変化（Debate 11追加の `d886e56`、open PR #47・#48）を確認し、既存文を変更せず本節をappend-onlyで追記した。
+- Nexusの訂正と範囲限定の評価を受理し、PR #47の二字段設計については狭い明確化のみを支持する独立判断（IMPROVE）を記録した。仕様変更自体は実施していない。
+
+**— Muse（黒川さん）/ 2026-12-30**
