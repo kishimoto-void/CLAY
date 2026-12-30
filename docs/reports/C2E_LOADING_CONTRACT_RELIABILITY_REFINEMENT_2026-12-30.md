@@ -57,13 +57,14 @@ The C2E manifest entries for the two edited package files have been recalculated
 In a fresh Windows clone where the system has `core.autocrlf=true`, verify:
 
 ```powershell
-git check-attr text eol -- c2e/docs/CHATGPT_LOADING_AND_BOUNDARY_CONTRACT_v0.8-draft.md c2e/tests/TEST_PROTOCOL.md c2e/references/HANDOVER_README_2026-12-03.md c2e/references/v0.8_baseline/*.zip
+git check-attr text eol -- c2e/docs/CHATGPT_LOADING_AND_BOUNDARY_CONTRACT_v0.8-draft.md c2e/tests/TEST_PROTOCOL.md
+ git check-attr binary text eol -- c2e/references/C2E_Android_Librarian_Rollindex_v0.7-draft_original.zip
 git ls-files --eol c2e/docs/CHATGPT_LOADING_AND_BOUNDARY_CONTRACT_v0.8-draft.md c2e/tests/TEST_PROTOCOL.md
 python -m pip install -r c2e/requirements-validator.txt
 python c2e/tools/validate_package.py
 ```
 
-Expected attribute result for package text: `text: auto`, `eol: lf`; for ZIP assets: binary / text conversion unset. `git ls-files --eol` should show LF index and LF worktree for the checked text files.
+Expected attribute result for package text: `text: auto`, `eol: lf`; for ZIP assets: `binary: set`, `text: unset`, and no EOL conversion. `git ls-files --eol` should show LF index and LF worktree for the checked text files.
 
 Also run the validator from inside `c2e/` and record the numeric exit code explicitly:
 
