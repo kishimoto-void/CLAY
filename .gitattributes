@@ -1,0 +1,8 @@
+# Normalize C2E text files to LF so manifest hashes remain stable
+# across Windows and Unix working trees, including core.autocrlf=true.
+c2e/** text=auto eol=lf
+
+# C2E archives and media are binary and must never undergo EOL conversion.
+c2e/**/*.zip binary
+c2e/**/*.docx binary
+c2e/**/*.webp binary

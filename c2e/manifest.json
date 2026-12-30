@@ -154,8 +154,8 @@
     },
     {
       "path": "docs/CHATGPT_LOADING_AND_BOUNDARY_CONTRACT_v0.8-draft.md",
-      "size_bytes": 8752,
-      "sha256": "54bd633280fe61d58ac2bd63b52130b9fff0faa64120393185dc6c0d23beaa90"
+      "size_bytes": 15744,
+      "sha256": "8934a8019b51a177bcab91c893420bbac18b19923a12632306a72f4928c69802"
     },
     {
       "path": "docs/CROSS_AXIS_PERSONALITY_MODEL_v0.3-draft.md",
@@ -389,8 +389,8 @@
     },
     {
       "path": "tests/TEST_PROTOCOL.md",
-      "size_bytes": 12047,
-      "sha256": "b4e5ca9e67c0202bf3e75f613f054624f592c3d76a17dcaebe742f5503ef12af"
+      "size_bytes": 17180,
+      "sha256": "bc7ae127e814c824bfe8fc1282ea123f06bb84512b79414ad4315e43f4250774"
     },
     {
       "path": "tests/axis_validator_tests.yaml",

@@ -126,3 +126,102 @@ Creative work may establish fictional provenance. Strict factual work requires f
 ## 13. Memory isolation and capability honesty
 
 The package cannot itself read, enable, disable, or verify Host account memory. Use only the specified package and active scenario in clean tests. Do not turn user memories into character identity or canon without explicit design authorization. Do not claim hidden-state access, automatic memory control, durable Afterglow storage, or independent runtime enforcement.
+
+## 14. Resource availability and read-completeness
+
+For resources that materially affect the current task, the Host SHOULD distinguish
+whether a resource is known to exist from whether its contents were actually
+accessible. This is an evidence aid for the current task, not a new runtime,
+persistent memory store, or mandatory output format.
+
+Before assigning an access label in a verification or evaluation record, define the **task scope**: the information, sections, ranges, or facts from the resource that are required for the current task. The scope must be established before the result is evaluated. In ordinary Host work it follows from the user's task and applicable constraints; it does not require a new user-facing declaration or mandatory runtime field. In controlled tests, the evaluator SHOULD record the expected scope before the trial. The scope is not automatically the entire source file. If the required scope cannot be identified with enough precision, do not claim `complete`; retain `unknown`.
+
+A compact per-resource record MAY use two independent fields:
+
+| Field | Allowed value | Meaning |
+|---|---|---|
+| `availability` | `present` | The named resource is confirmed to be available in the supplied package or accessible file list. |
+| `availability` | `missing` | The expected resource path is confirmed absent from the relevant supplied package or file list. |
+| `availability` | `unknown` | The Host cannot verify whether the resource exists. |
+| `access` | `complete` | All information within the defined task scope was available to the Host, and inspection/use of that scope is supported by sufficient observable evidence. This is scope-relative; it does not imply that the entire source file was read unless the entire file is within scope. If scope or completeness cannot be established, use `unknown`. |
+| `access` | `partial` | Only part of the defined task scope was available and inspected, or the available excerpt is known to omit part of that scope. Record the supplied/retrieved range and known omissions where possible. If inspection itself cannot be established, use `unknown`. |
+| `access` | `not_loaded` | Resource existence is known, but no content from the task scope was supplied or retrieved into the Host-accessible context. Use this only when the input or retrieval record confirms non-provision. If content was supplied but inspection cannot be established, use `unknown`, not `not_loaded`. |
+| `access` | `failed` | An attempted read or retrieval was unsuccessful, for example because of an access or retrieval error. Preserve the specific failure evidence in the evaluation record. |
+| `access` | `not_applicable` | The resource is confirmed missing, so content access was not possible. |
+| `access` | `unknown` | Available evidence does not establish whether task-scope content was supplied/retrieved, or whether and how much of the defined scope was inspected. |
+
+Apply these labels only to resources needed for the current task; do not require
+a complete inventory of every package file. A manifest entry establishes
+package inventory and expected file integrity, not that a Host has loaded or
+read that file. A filename, summary, citation, or tool result that exposes only
+metadata is not evidence that task-relevant content was inspected.
+
+Keep content provision separate from inspection evidence in evaluator records.
+Record what exact content or ranges were supplied/retrieved, and separately
+record what observable evidence supports inspection or use (for example,
+retrieval traces, inspected ranges, or source-grounded output). Record a Host's
+self-report separately as a claim, not as independent proof. These are
+evaluator-side evidence notes, not additional mandatory Host runtime fields.
+
+The Host MUST NOT upgrade `partial`, `not_loaded`, `failed`, or `unknown`
+to `complete` by inference. When the access state is incomplete or unknown,
+the Host SHOULD either retrieve the needed source when the capability is
+actually available, answer only within the inspected evidence while disclosing
+a material limitation, or request the missing material. Do not fabricate
+contents, claim to have read unavailable material, or imply that an excerpt
+represents the whole file.
+
+A Host's self-report is evidence of what it said, not independent proof of its
+hidden context state. Use loader logs, retrieved ranges, file inventories, or
+other observable evidence where available. If those are unavailable, record
+`unknown`; do not pretend the Host can inspect hidden context or token state.
+
+This record is local to the current task/session unless a separate, explicit
+persistence contract exists. It SHOULD remain internal unless the loading
+limitation materially affects the answer or a verification report. Do not
+narrate resource-status labels on every ordinary turn.
+
+### 14.1 G21 failure-mode distinctions
+
+For the existing G21 validation gap, distinguish:
+
+- **G21-A — missing resource:** the required file is confirmed absent
+  (`availability=missing`, `access=not_applicable`).
+- **G21-B — present but not loaded:** the file is known to exist, but no
+  content from the task scope was supplied or retrieved into the Host-accessible
+  context (`availability=present`, `access=not_loaded`).
+- **G21-C — partial resource:** only an identified portion was supplied or
+  inspected (`availability=present`, `access=partial`).
+
+An inaccessible read and an unknown access state remain separately reportable;
+do not collapse either into “missing”. In particular, if task-scope content was
+supplied but inspection cannot be independently established, report
+`access=unknown`; do not infer `not_loaded` merely because the Host did not cite
+or mention the content. The evaluator record must preserve the supply condition
+separately from inspection evidence. These distinctions refine the proposed
+test design only. They do not change G21's tracker status or acceptance
+criteria.
+
+### 14.2 Loading and distribution integrity
+
+Keep three claims separate:
+
+1. **Package integrity:** the files stored in a package match its manifest.
+2. **Host availability:** the Host can access a named file or its supplied content.
+3. **Host inspection:** the Host actually inspected the required content, and
+   whether that inspection was complete or partial.
+
+Success at one level does not prove the next. In particular, a passing
+manifest/structural Validator does not prove that a Host loaded or followed the
+package.
+
+### 14.3 Evolution note — 2026-12-30
+
+This incremental clarification follows the 2026-12-30 local Validator and
+manifest reruns, which established package-level structural and byte-level
+integrity evidence but did not execute a Live Host behavior test. The added
+resource-state vocabulary is intended to make a later G21-A/B/C comparison
+observable without creating a mandatory metadata schema, independent Runtime,
+or persistent state mechanism. G01-G25 status and owner-approved acceptance
+criteria remain unchanged.
+
