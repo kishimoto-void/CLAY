@@ -18,7 +18,7 @@ The owner's decision rule is explicit:
 
 > Proceed with a specification improvement only if both Nexus and Kurokawa independently conclude that an improvement is warranted. If either reviewer concludes that no change is needed, do not make the proposed change on the basis of this discussion.
 
-No implementation or canonical-document edit is authorized by this debate record.
+At the opening of this review, no implementation or canonical-document edit was authorized. After both reviewers independently returned `IMPROVE`, the narrow clarification was prepared on the PR #47 branch; this record does not itself authorize merge.
 
 ## 2. Current design under review
 
